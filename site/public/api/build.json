@@ -1,18 +1,18 @@
 {
- "build_number": "2c6fd5e09aaf4cfa",
- "generated_at": "2026-11-20T03:23:35Z",
- "dump_seconds": 162.2,
+ "build_number": "a6be0dc9d0dd480e",
+ "generated_at": "2026-12-02T16:11:02Z",
+ "dump_seconds": 175.9,
  "valid": true,
  "offsets": {
-  "count": 405
+  "count": 422
  },
  "fflags": {
-  "count": 15270
+  "count": 15258
  },
  "functions": {
-  "count": 0
+  "count": 11
  },
  "classes": {
-  "count": 76
+  "count": 80
  }
 }

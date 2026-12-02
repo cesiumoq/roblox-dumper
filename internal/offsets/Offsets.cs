@@ -2,11 +2,11 @@
 
 /*                  https://roblox-dump.vercel.app
 
-/*  Total Offsets   :  405
+/*  Total Offsets   :  422
 
-/*  Dumped At       : 03:23 20/11/2026 (GMT)
+/*  Dumped At       : 16:11 02/12/2026 (GMT)
 
-/*  Dumped In       : 161,8s
+/*  Dumped In       : 175,7s
 
 */
 using System;
@@ -14,7 +14,7 @@ namespace Offsets
 {
     public static class Info
     {
-        public const string ClientVersion = "version-2c6fd5e09aaf4cfa";
+        public const string ClientVersion = "version-a6be0dc9d0dd480e";
     }
     public static class AirProperties
     {
@@ -25,7 +25,7 @@ namespace Offsets
     {
         public const long Animation = 0xa0;
         public const long Animator = 0xf8;
-        public const long IsPlaying = 0xa40;
+        public const long IsPlaying = 0xa48;
         public const long Looped = 0xcd;
         public const long Speed = 0xbc;
         public const long TimePosition = 0xc0;
@@ -55,7 +55,7 @@ namespace Offsets
         public const long Massless = 0x122;
         public const long Primitive = 0x178;
         public const long Reflectance = 0xf4;
-        public const long Shape = 0x1a0;
+        public const long Shape = 0x1c0;
         public const long Transparency = 0x118;
     }
     public static class Beam
@@ -101,8 +101,8 @@ namespace Offsets
         public const long CameraType = 0x120;
         public const long FieldOfView = 0x128;
         public const long ImagePlaneDepth = 0x2d4;
-        public const long Position = 0xe4;
-        public const long Rotation = 0xc0;
+        public const long Position = 0x0;
+        public const long Rotation = 0x0;
         public const long Viewport = 0x284;
         public const long ViewportSize = 0x2c4;
     }
@@ -137,13 +137,13 @@ namespace Offsets
     }
     public static class DataModel
     {
-        public const long CreatorId = 0x190;
-        public const long GameId = 0x198;
+        public const long CreatorId = 0x0;
+        public const long GameId = 0x0;
         public const long GameLoaded = 0x5b8;
         public const long JobId = 0x108;
-        public const long PlaceId = 0x1a0;
+        public const long PlaceId = 0x0;
         public const long PlaceVersion = 0x1bc;
-        public const long PrimitiveCount = 0x430;
+        public const long PrimitiveCount = 0x1a5;
         public const long ScriptContext = 0x440;
         public const long ServerIP = 0x5a0;
         public const long ToRenderView1 = 0x1d8;
@@ -175,7 +175,7 @@ namespace Offsets
     }
     public static class FakeDataModel
     {
-        public const long Pointer = 0x8e16368;
+        public const long Pointer = 0x8f64f10;
         public const long RealDataModel = 0x1f8;
     }
     public static class FileMeshData
@@ -207,11 +207,11 @@ namespace Offsets
         public const long Position = 0x2a8;
         public const long RichText = 0x7c8;
         public const long Rotation = 0xd0;
-        public const long ScreenGui_Enabled = 0x40d;
+        public const long ScreenGui_Enabled = 0x0;
         public const long Size = 0x2c8;
         public const long Text = 0xa30;
         public const long TextColor3 = 0xae0;
-        public const long Visible = 0x730;
+        public const long Visible = 0x72d;
         public const long ZIndex = 0x33c;
     }
     public static class HandleAdornment
@@ -232,7 +232,7 @@ namespace Offsets
         public const long Health = 0x184;
         public const long HealthDisplayDistance = 0x17c;
         public const long HealthDisplayType = 0x180;
-        public const long HipHeight = 0x188;
+        public const long HipHeight = 0x0;
         public const long HumanoidRootPart = 0x460;
         public const long HumanoidState = 0x8a8;
         public const long HumanoidStateID = 0x20;
@@ -266,6 +266,7 @@ namespace Offsets
         public const long ClassBase = 0x1b8;
         public const long ClassDescriptor = 0x18;
         public const long ClassName = 0x8;
+        public const long FireTouchInterest = 0xa028f0;
         public const long Name = 0x0;
         public const long NameContainer = 0x68;
         public const long Parent = 0x60;
@@ -351,21 +352,24 @@ namespace Offsets
     }
     public static class MeshPart
     {
-        public const long MeshId = 0x2f8;
-        public const long MeshSize = 0x210;
-        public const long Texture = 0x328;
+        public const long MeshId = 0x310;
+        public const long MeshSize = 0x208;
+        public const long Texture = 0x340;
     }
     public static class Misc
     {
         public const long Adornee = 0xd8;
         public const long AnimationId = 0xa8;
+        public const long PrintIdentity = 0x206c4a0;
+        public const long RbxTransportConnection = 0x7221ab8;
         public const long StringLength = 0x10;
+        public const long UnregisteredValueGetSet = 0x72a7bc8;
         public const long Value = 0xa0;
     }
     public static class Model
     {
-        public const long PrimaryPart = 0x240;
-        public const long Scale = 0x12c;
+        public const long PrimaryPart = 0x248;
+        public const long Scale = 0x134;
     }
     public static class ModuleScript
     {
@@ -388,37 +392,37 @@ namespace Offsets
     }
     public static class ParticleEmitter
     {
-        public const long Acceleration = 0x1c8;
-        public const long Brightness = 0x204;
-        public const long Drag = 0x208;
-        public const long Lifetime = 0x1dc;
-        public const long LightEmission = 0x220;
-        public const long LightInfluence = 0x224;
-        public const long Rate = 0x230;
-        public const long RotSpeed = 0x1e4;
-        public const long Rotation = 0x1ec;
-        public const long Speed = 0x1f4;
-        public const long SpreadAngle = 0x1fc;
-        public const long Texture = 0x1a8;
-        public const long TimeScale = 0x244;
-        public const long VelocityInheritance = 0x248;
-        public const long ZOffset = 0x24c;
+        public const long Acceleration = 0x4e8;
+        public const long Brightness = 0x544;
+        public const long Drag = 0x548;
+        public const long Lifetime = 0x50c;
+        public const long LightEmission = 0x560;
+        public const long LightInfluence = 0x564;
+        public const long Rate = 0x570;
+        public const long RotSpeed = 0x514;
+        public const long Rotation = 0x51c;
+        public const long Speed = 0x524;
+        public const long SpreadAngle = 0x52c;
+        public const long Texture = 0x498;
+        public const long TimeScale = 0x584;
+        public const long VelocityInheritance = 0x588;
+        public const long ZOffset = 0x58c;
     }
     public static class Player
     {
-        public const long AccountAge = 0x364;
-        public const long CameraMode = 0x378;
+        public const long AccountAge = 0x384;
+        public const long CameraMode = 0x398;
         public const long DisplayName = 0x120;
-        public const long HealthDisplayDistance = 0x3a0;
+        public const long HealthDisplayDistance = 0x3c0;
         public const long LocalPlayer = 0x118;
-        public const long LocaleId = 0x100;
-        public const long MaxZoomDistance = 0x370;
-        public const long MinZoomDistance = 0x374;
-        public const long ModelInstance = 0x2a0;
-        public const long Mouse = 0x1278;
-        public const long NameDisplayDistance = 0x3b0;
-        public const long Team = 0x2e0;
-        public const long TeamColor = 0x3b8;
+        public const long LocaleId = 0x0;
+        public const long MaxZoomDistance = 0x390;
+        public const long MinZoomDistance = 0x394;
+        public const long ModelInstance = 0x2c0;
+        public const long Mouse = 0x1330;
+        public const long NameDisplayDistance = 0x3d0;
+        public const long Team = 0x300;
+        public const long TeamColor = 0x3d8;
         public const long UserId = 0xb8;
     }
     public static class PlayerConfigurer
@@ -460,6 +464,22 @@ namespace Offsets
         public const long ObjectText = 0xb8;
         public const long RequiresLineOfSight = 0x11f;
     }
+    public static class RakNet
+    {
+        public const long ConvertItemEnumToString = 0x4a838b0;
+        public const long RakPeer = 0x71bc600;
+    }
+    public static class Raycast
+    {
+        public const long FastClusterEntity = 0x7220f20;
+    }
+    public static class RbxTransport
+    {
+        public const long ClientSend = 0x3ff1330;
+        public const long GetConnectionErrorName = 0x5550180;
+        public const long RbxTransportConnection = 0x7221ab8;
+        public const long RtcAppConnection = 0x71b04b8;
+    }
     public static class RenderJob
     {
         public const long FakeDataModel = 0x38;
@@ -475,8 +495,8 @@ namespace Offsets
     }
     public static class RunService
     {
-        public const long HeartbeatFPS = 0xbe;
-        public const long HeartbeatTask = 0x28e38;
+        public const long HeartbeatFPS = 0xdc;
+        public const long HeartbeatTask = 0x1f8;
     }
     public static class Script
     {
@@ -489,7 +509,7 @@ namespace Offsets
         public const long LuaState = 0x200;
         public const long LuaStateAlt = 0x208;
         public const long RequireBypass = 0x0;
-        public const long VTable = 0x7269f98;
+        public const long VTable = 0x7198958;
         public const long VTableSub = 0x726a228;
         public const long VTableSubSlot = 0x98;
     }
@@ -499,6 +519,11 @@ namespace Offsets
     }
     public static class Sky
     {
+        public const long DrawCubeCall = 0x3ccf420;
+        public const long DrawSkyEnv = 0x3ccf420;
+        public const long DrawSkyPixel = 0x3ccf420;
+        public const long DrawStars = 0x3ccf420;
+        public const long DrawSun = 0x3ccf420;
         public const long MoonAngularSize = 0x22c;
         public const long MoonTextureId = 0xb0;
         public const long SkyboxBk = 0xe0;
@@ -525,7 +550,7 @@ namespace Offsets
     }
     public static class SpawnLocation
     {
-        public const long AllowTeamChangeOnTouch = 0x1d8;
+        public const long AllowTeamChangeOnTouch = 0x3d;
         public const long Enabled = 0x1d9;
         public const long ForcefieldDuration = 0x1d0;
         public const long Neutral = 0x1da;
@@ -538,7 +563,7 @@ namespace Offsets
     }
     public static class StatsItem
     {
-        public const long Value = 0xb93d;
+        public const long Value = 0x98;
     }
     public static class SunRaysEffect
     {
@@ -558,13 +583,17 @@ namespace Offsets
         public const long NormalMap = 0x140;
         public const long RoughnessMap = 0x170;
     }
+    public static class Task
+    {
+        public const long TaskWait = 0x2075060;
+    }
     public static class TaskScheduler
     {
         public const long JobEnd = 0xd0;
         public const long JobName = 0x18;
         public const long JobStart = 0xc8;
-        public const long MaxFPS = 0xb0;
-        public const long Pointer = 0x8da5d98;
+        public const long MaxFPS = 0x1000;
+        public const long Pointer = 0x8f17a58;
     }
     public static class Team
     {
@@ -573,7 +602,7 @@ namespace Offsets
     public static class Terrain
     {
         public const long GrassLength = 0x1d8;
-        public const long MaterialColors = 0x4a0;
+        public const long MaterialColors = 0x4a8;
         public const long WaterColor = 0x1c8;
         public const long WaterReflectance = 0x1e0;
         public const long WaterTransparency = 0x1e4;
@@ -587,17 +616,17 @@ namespace Offsets
     }
     public static class Tool
     {
-        public const long CanBeDropped = 0x4a0;
-        public const long Enabled = 0x4a1;
-        public const long Grip = 0x494;
-        public const long ManualActivationOnly = 0x4a2;
-        public const long RequiresHandle = 0x4a3;
-        public const long TextureId = 0x348;
-        public const long Tooltip = 0x450;
+        public const long CanBeDropped = 0x4a8;
+        public const long Enabled = 0x4a9;
+        public const long Grip = 0x49c;
+        public const long ManualActivationOnly = 0x4aa;
+        public const long RequiresHandle = 0x95;
+        public const long TextureId = 0x350;
+        public const long Tooltip = 0x458;
     }
     public static class UnionOperation
     {
-        public const long AssetId = 0x2f8;
+        public const long AssetId = 0x310;
     }
     public static class UserInputService
     {
@@ -615,7 +644,7 @@ namespace Offsets
     {
         public const long Dimensions = 0xb10;
         public const long FakeDataModel = 0xaf0;
-        public const long Pointer = 0x8896b98;
+        public const long Pointer = 0x8a07518;
         public const long RenderView = 0xc50;
         public const long ViewMatrix = 0x1b0;
     }
@@ -636,17 +665,17 @@ namespace Offsets
     }
     public static class Workspace
     {
-        public const long CurrentCamera = 0x4a0;
-        public const long DistributedGameTime = 0x4c0;
-        public const long ReadOnlyGravity = 0x9c8;
-        public const long World = 0x3f8;
+        public const long CurrentCamera = 0x4a8;
+        public const long DistributedGameTime = 0x4c8;
+        public const long ReadOnlyGravity = 0x9f8;
+        public const long World = 0x408;
     }
     public static class World
     {
-        public const long AirProperties = 0x230;
-        public const long FallenPartsDestroyHeight = 0x20c;
-        public const long Gravity = 0x218;
-        public const long Primitives = 0x2a0;
-        public const long worldStepsPerSec = 0x868;
+        public const long AirProperties = 0x228;
+        public const long FallenPartsDestroyHeight = 0x204;
+        public const long Gravity = 0x210;
+        public const long Primitives = 0x298;
+        public const long worldStepsPerSec = 0x870;
     }
 }

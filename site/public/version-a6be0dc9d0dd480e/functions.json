@@ -1,0 +1,15 @@
+{
+ "functions": {
+  "ClientSend": "0x3FF1330",
+  "ConvertItemEnumToString": "0x4A838B0",
+  "DrawCubeCall": "0x3CCF420",
+  "DrawSkyEnv": "0x3CCF420",
+  "DrawSkyPixel": "0x3CCF420",
+  "DrawStars": "0x3CCF420",
+  "DrawSun": "0x3CCF420",
+  "FireTouchInterest": "0xA028F0",
+  "GetConnectionErrorName": "0x5550180",
+  "PrintIdentity": "0x206C4A0",
+  "TaskWait": "0x2075060"
+ }
+}

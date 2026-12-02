@@ -1,6 +1,6 @@
 {
- "version": "version-2c6fd5e09aaf4cfa",
- "time": "2026-11-20 04:23:35",
+ "version": "version-a6be0dc9d0dd480e",
+ "time": "2026-12-02 17:11:02",
  "types": {
   "AirProperties": {
    "AirDensity": "uintptr_t",
@@ -221,6 +221,7 @@
    "ClassBase": "uintptr_t",
    "ClassDescriptor": "uintptr_t",
    "ClassName": "uintptr_t",
+   "FireTouchInterest": "uintptr_t",
    "Name": "uintptr_t",
    "NameContainer": "uintptr_t",
    "Parent": "uintptr_t",
@@ -304,7 +305,10 @@
   "Misc": {
    "Adornee": "uintptr_t",
    "AnimationId": "uintptr_t",
+   "PrintIdentity": "uintptr_t",
+   "RbxTransportConnection": "uintptr_t",
    "StringLength": "uintptr_t",
+   "UnregisteredValueGetSet": "uintptr_t",
    "Value": "uintptr_t"
   },
   "Model": {
@@ -422,6 +426,11 @@
    "Occupant": "uintptr_t"
   },
   "Sky": {
+   "DrawCubeCall": "uintptr_t",
+   "DrawSkyEnv": "uintptr_t",
+   "DrawSkyPixel": "uintptr_t",
+   "DrawStars": "uintptr_t",
+   "DrawSun": "uintptr_t",
    "MoonAngularSize": "uintptr_t",
    "MoonTextureId": "uintptr_t",
    "SkyboxBk": "uintptr_t",
@@ -547,6 +556,22 @@
    "Gravity": "uintptr_t",
    "Primitives": "uintptr_t",
    "worldStepsPerSec": "uintptr_t"
+  },
+  "Task": {
+   "TaskWait": "uintptr_t"
+  },
+  "Raycast": {
+   "FastClusterEntity": "uintptr_t"
+  },
+  "RbxTransport": {
+   "ClientSend": "uintptr_t",
+   "GetConnectionErrorName": "uintptr_t",
+   "RbxTransportConnection": "uintptr_t",
+   "RtcAppConnection": "uintptr_t"
+  },
+  "RakNet": {
+   "ConvertItemEnumToString": "uintptr_t",
+   "RakPeer": "uintptr_t"
   },
   "Functions": {
    "PrintIdentity": "uintptr_t"

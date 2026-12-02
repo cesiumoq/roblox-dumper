@@ -21,7 +21,7 @@
    },
    {
     "name": "IsPlaying",
-    "rva": "0xA40"
+    "rva": "0xA48"
    },
    {
     "name": "Looped",
@@ -101,7 +101,7 @@
    },
    {
     "name": "Shape",
-    "rva": "0x1A0"
+    "rva": "0x1C0"
    },
    {
     "name": "Transparency",
@@ -225,11 +225,11 @@
    },
    {
     "name": "Position",
-    "rva": "0xE4"
+    "rva": "0x0"
    },
    {
     "name": "Rotation",
-    "rva": "0xC0"
+    "rva": "0x0"
    },
    {
     "name": "Viewport",
@@ -309,11 +309,11 @@
   "DataModel": [
    {
     "name": "CreatorId",
-    "rva": "0x190"
+    "rva": "0x0"
    },
    {
     "name": "GameId",
-    "rva": "0x198"
+    "rva": "0x0"
    },
    {
     "name": "GameLoaded",
@@ -325,7 +325,7 @@
    },
    {
     "name": "PlaceId",
-    "rva": "0x1A0"
+    "rva": "0x0"
    },
    {
     "name": "PlaceVersion",
@@ -333,7 +333,7 @@
    },
    {
     "name": "PrimitiveCount",
-    "rva": "0x430"
+    "rva": "0x1A5"
    },
    {
     "name": "ScriptContext",
@@ -431,7 +431,7 @@
   "FakeDataModel": [
    {
     "name": "Pointer",
-    "rva": "0x8E16368"
+    "rva": "0x8F64F10"
    },
    {
     "name": "RealDataModel",
@@ -519,7 +519,7 @@
    },
    {
     "name": "ScreenGui_Enabled",
-    "rva": "0x40D"
+    "rva": "0x0"
    },
    {
     "name": "Size",
@@ -535,7 +535,7 @@
    },
    {
     "name": "Visible",
-    "rva": "0x730"
+    "rva": "0x72D"
    },
    {
     "name": "ZIndex",
@@ -599,7 +599,7 @@
    },
    {
     "name": "HipHeight",
-    "rva": "0x188"
+    "rva": "0x0"
    },
    {
     "name": "HumanoidRootPart",
@@ -722,6 +722,10 @@
    {
     "name": "ClassName",
     "rva": "0x8"
+   },
+   {
+    "name": "FireTouchInterest",
+    "rva": "0xA028F0"
    },
    {
     "name": "Name",
@@ -975,15 +979,15 @@
   "MeshPart": [
    {
     "name": "MeshId",
-    "rva": "0x2F8"
+    "rva": "0x310"
    },
    {
     "name": "MeshSize",
-    "rva": "0x210"
+    "rva": "0x208"
    },
    {
     "name": "Texture",
-    "rva": "0x328"
+    "rva": "0x340"
    }
   ],
   "Misc": [
@@ -996,8 +1000,20 @@
     "rva": "0xA8"
    },
    {
+    "name": "PrintIdentity",
+    "rva": "0x206C4A0"
+   },
+   {
+    "name": "RbxTransportConnection",
+    "rva": "0x7221AB8"
+   },
+   {
     "name": "StringLength",
     "rva": "0x10"
+   },
+   {
+    "name": "UnregisteredValueGetSet",
+    "rva": "0x72A7BC8"
    },
    {
     "name": "Value",
@@ -1007,11 +1023,11 @@
   "Model": [
    {
     "name": "PrimaryPart",
-    "rva": "0x240"
+    "rva": "0x248"
    },
    {
     "name": "Scale",
-    "rva": "0x12C"
+    "rva": "0x134"
    }
   ],
   "ModuleScript": [
@@ -1063,73 +1079,73 @@
   "ParticleEmitter": [
    {
     "name": "Acceleration",
-    "rva": "0x1C8"
+    "rva": "0x4E8"
    },
    {
     "name": "Brightness",
-    "rva": "0x204"
+    "rva": "0x544"
    },
    {
     "name": "Drag",
-    "rva": "0x208"
+    "rva": "0x548"
    },
    {
     "name": "Lifetime",
-    "rva": "0x1DC"
+    "rva": "0x50C"
    },
    {
     "name": "LightEmission",
-    "rva": "0x220"
+    "rva": "0x560"
    },
    {
     "name": "LightInfluence",
-    "rva": "0x224"
+    "rva": "0x564"
    },
    {
     "name": "Rate",
-    "rva": "0x230"
+    "rva": "0x570"
    },
    {
     "name": "RotSpeed",
-    "rva": "0x1E4"
+    "rva": "0x514"
    },
    {
     "name": "Rotation",
-    "rva": "0x1EC"
+    "rva": "0x51C"
    },
    {
     "name": "Speed",
-    "rva": "0x1F4"
+    "rva": "0x524"
    },
    {
     "name": "SpreadAngle",
-    "rva": "0x1FC"
+    "rva": "0x52C"
    },
    {
     "name": "Texture",
-    "rva": "0x1A8"
+    "rva": "0x498"
    },
    {
     "name": "TimeScale",
-    "rva": "0x244"
+    "rva": "0x584"
    },
    {
     "name": "VelocityInheritance",
-    "rva": "0x248"
+    "rva": "0x588"
    },
    {
     "name": "ZOffset",
-    "rva": "0x24C"
+    "rva": "0x58C"
    }
   ],
   "Player": [
    {
     "name": "AccountAge",
-    "rva": "0x364"
+    "rva": "0x384"
    },
    {
     "name": "CameraMode",
-    "rva": "0x378"
+    "rva": "0x398"
    },
    {
     "name": "DisplayName",
@@ -1137,7 +1153,7 @@
    },
    {
     "name": "HealthDisplayDistance",
-    "rva": "0x3A0"
+    "rva": "0x3C0"
    },
    {
     "name": "LocalPlayer",
@@ -1145,35 +1161,35 @@
    },
    {
     "name": "LocaleId",
-    "rva": "0x100"
+    "rva": "0x0"
    },
    {
     "name": "MaxZoomDistance",
-    "rva": "0x370"
+    "rva": "0x390"
    },
    {
     "name": "MinZoomDistance",
-    "rva": "0x374"
+    "rva": "0x394"
    },
    {
     "name": "ModelInstance",
-    "rva": "0x2A0"
+    "rva": "0x2C0"
    },
    {
     "name": "Mouse",
-    "rva": "0x1278"
+    "rva": "0x1330"
    },
    {
     "name": "NameDisplayDistance",
-    "rva": "0x3B0"
+    "rva": "0x3D0"
    },
    {
     "name": "Team",
-    "rva": "0x2E0"
+    "rva": "0x300"
    },
    {
     "name": "TeamColor",
-    "rva": "0x3B8"
+    "rva": "0x3D8"
    },
    {
     "name": "UserId",
@@ -1286,6 +1302,40 @@
     "rva": "0x11F"
    }
   ],
+  "RakNet": [
+   {
+    "name": "ConvertItemEnumToString",
+    "rva": "0x4A838B0"
+   },
+   {
+    "name": "RakPeer",
+    "rva": "0x71BC600"
+   }
+  ],
+  "Raycast": [
+   {
+    "name": "FastClusterEntity",
+    "rva": "0x7220F20"
+   }
+  ],
+  "RbxTransport": [
+   {
+    "name": "ClientSend",
+    "rva": "0x3FF1330"
+   },
+   {
+    "name": "GetConnectionErrorName",
+    "rva": "0x5550180"
+   },
+   {
+    "name": "RbxTransportConnection",
+    "rva": "0x7221AB8"
+   },
+   {
+    "name": "RtcAppConnection",
+    "rva": "0x71B04B8"
+   }
+  ],
   "RenderJob": [
    {
     "name": "FakeDataModel",
@@ -1321,11 +1371,11 @@
   "RunService": [
    {
     "name": "HeartbeatFPS",
-    "rva": "0xBE"
+    "rva": "0xDC"
    },
    {
     "name": "HeartbeatTask",
-    "rva": "0x28E38"
+    "rva": "0x1F8"
    }
   ],
   "Script": [
@@ -1357,7 +1407,7 @@
    },
    {
     "name": "VTable",
-    "rva": "0x7269F98"
+    "rva": "0x7198958"
    },
    {
     "name": "VTableSub",
@@ -1375,6 +1425,26 @@
    }
   ],
   "Sky": [
+   {
+    "name": "DrawCubeCall",
+    "rva": "0x3CCF420"
+   },
+   {
+    "name": "DrawSkyEnv",
+    "rva": "0x3CCF420"
+   },
+   {
+    "name": "DrawSkyPixel",
+    "rva": "0x3CCF420"
+   },
+   {
+    "name": "DrawStars",
+    "rva": "0x3CCF420"
+   },
+   {
+    "name": "DrawSun",
+    "rva": "0x3CCF420"
+   },
    {
     "name": "MoonAngularSize",
     "rva": "0x22C"
@@ -1461,7 +1531,7 @@
   "SpawnLocation": [
    {
     "name": "AllowTeamChangeOnTouch",
-    "rva": "0x1D8"
+    "rva": "0x3D"
    },
    {
     "name": "Enabled",
@@ -1493,7 +1563,7 @@
   "StatsItem": [
    {
     "name": "Value",
-    "rva": "0xB93D"
+    "rva": "0x98"
    }
   ],
   "SunRaysEffect": [
@@ -1548,6 +1618,12 @@
     "rva": "0x170"
    }
   ],
+  "Task": [
+   {
+    "name": "TaskWait",
+    "rva": "0x2075060"
+   }
+  ],
   "TaskScheduler": [
    {
     "name": "JobEnd",
@@ -1563,11 +1639,11 @@
    },
    {
     "name": "MaxFPS",
-    "rva": "0xB0"
+    "rva": "0x1000"
    },
    {
     "name": "Pointer",
-    "rva": "0x8DA5D98"
+    "rva": "0x8F17A58"
    }
   ],
   "Team": [
@@ -1583,7 +1659,7 @@
    },
    {
     "name": "MaterialColors",
-    "rva": "0x4A0"
+    "rva": "0x4A8"
    },
    {
     "name": "WaterColor",
@@ -1619,37 +1695,37 @@
   "Tool": [
    {
     "name": "CanBeDropped",
-    "rva": "0x4A0"
+    "rva": "0x4A8"
    },
    {
     "name": "Enabled",
-    "rva": "0x4A1"
+    "rva": "0x4A9"
    },
    {
     "name": "Grip",
-    "rva": "0x494"
+    "rva": "0x49C"
    },
    {
     "name": "ManualActivationOnly",
-    "rva": "0x4A2"
+    "rva": "0x4AA"
    },
    {
     "name": "RequiresHandle",
-    "rva": "0x4A3"
+    "rva": "0x95"
    },
    {
     "name": "TextureId",
-    "rva": "0x348"
+    "rva": "0x350"
    },
    {
     "name": "Tooltip",
-    "rva": "0x450"
+    "rva": "0x458"
    }
   ],
   "UnionOperation": [
    {
     "name": "AssetId",
-    "rva": "0x2F8"
+    "rva": "0x310"
    }
   ],
   "UserInputService": [
@@ -1691,7 +1767,7 @@
    },
    {
     "name": "Pointer",
-    "rva": "0x8896B98"
+    "rva": "0x8A07518"
    },
    {
     "name": "RenderView",
@@ -1735,41 +1811,41 @@
   "Workspace": [
    {
     "name": "CurrentCamera",
-    "rva": "0x4A0"
+    "rva": "0x4A8"
    },
    {
     "name": "DistributedGameTime",
-    "rva": "0x4C0"
+    "rva": "0x4C8"
    },
    {
     "name": "ReadOnlyGravity",
-    "rva": "0x9C8"
+    "rva": "0x9F8"
    },
    {
     "name": "World",
-    "rva": "0x3F8"
+    "rva": "0x408"
    }
   ],
   "World": [
    {
     "name": "AirProperties",
-    "rva": "0x230"
+    "rva": "0x228"
    },
    {
     "name": "FallenPartsDestroyHeight",
-    "rva": "0x20C"
+    "rva": "0x204"
    },
    {
     "name": "Gravity",
-    "rva": "0x218"
+    "rva": "0x210"
    },
    {
     "name": "Primitives",
-    "rva": "0x2A0"
+    "rva": "0x298"
    },
    {
     "name": "worldStepsPerSec",
-    "rva": "0x868"
+    "rva": "0x870"
    }
   ]
  }
