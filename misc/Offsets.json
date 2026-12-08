@@ -1,22 +1,22 @@
 {
-  "version": "version-a6be0dc9d0dd480e",
+  "version": "version-70bb79661b974de9",
   "offsets": {
     "TaskScheduler": {
-      "Pointer": 137487408,
+      "Pointer": 140522904,
       "MaxFPS": 176,
       "JobEnd": 208,
       "JobName": 24,
       "JobStart": 200
     },
     "VisualEngine": {
-      "Pointer": 140178616,
+      "Pointer": 143350376,
       "ViewMatrix": 432,
       "Dimensions": 2832,
       "FakeDataModel": 2800,
       "RenderView": 3152
     },
     "FakeDataModel": {
-      "Pointer": 140178616,
+      "Pointer": 143350376,
       "RealDataModel": 504
     },
     "AirProperties": {
@@ -24,7 +24,7 @@
       "GlobalWind": 60
     },
     "AnimationTrack": {
-      "Animation": 160,
+      "Animation": 8,
       "Animator": 8,
       "IsPlaying": 2576,
       "Looped": 205,
@@ -53,7 +53,7 @@
       "Primitive": 376,
       "Reflectance": 244,
       "Shape": 416,
-      "Transparency": 176
+      "Transparency": 280
     },
     "Beam": {
       "Attachment0": 328,
@@ -71,17 +71,17 @@
       "ZOffset": 408
     },
     "BloomEffect": {
-      "Enabled": 152,
+      "Enabled": 24,
       "Intensity": 160,
-      "Size": 164,
+      "Size": 200,
       "Threshold": 168
     },
     "BlurEffect": {
-      "Enabled": 152,
-      "Size": 160
+      "Enabled": 24,
+      "Size": 200
     },
     "ByteCode": {
-      "Size": 40,
+      "Size": 200,
       "Pointer": 24
     },
     "CachedItem": {
@@ -92,8 +92,8 @@
       "CameraType": 288,
       "FieldOfView": 296,
       "ImagePlaneDepth": 724,
-      "Position": 228,
-      "Rotation": 192,
+      "Position": 100,
+      "Rotation": 64,
       "Viewport": 644,
       "ViewportSize": 708
     },
@@ -114,19 +114,19 @@
     "ColorCorrectionEffect": {
       "Brightness": 172,
       "Contrast": 176,
-      "Enabled": 152,
+      "Enabled": 24,
       "TintColor": 160
     },
     "ColorGradingEffect": {
-      "Enabled": 152,
+      "Enabled": 24,
       "TonemapperPreset": 160
     },
     "DataModel": {
       "CreatorId": 400,
-      "GameId": 408,
-      "GameLoaded": 1464,
+      "GameId": 8,
+      "GameLoaded": 448,
       "JobId": 264,
-      "PlaceId": 416,
+      "PlaceId": 16,
       "PlaceVersion": 444,
       "ServerIP": 1440,
       "ToRenderView1": 472,
@@ -137,7 +137,7 @@
       "ScriptContext": 1088
     },
     "DepthOfFieldEffect": {
-      "Enabled": 152,
+      "Enabled": 24,
       "FarIntensity": 160,
       "FocusDistance": 164,
       "InFocusRadius": 168,
@@ -159,7 +159,7 @@
     "FileMeshData": {
       "AABBMax": 396,
       "AABBMin": 384,
-      "Faces": 48,
+      "Faces": 24,
       "FacesEnd": 56,
       "Vertices": 0,
       "VerticesEnd": 8
@@ -179,14 +179,14 @@
       "RichText": 1992,
       "Rotation": 208,
       "ScreenGui_Enabled": 1037,
-      "Size": 712,
+      "Size": 200,
       "Text": 2608,
       "TextColor3": 2784,
       "Visible": 40,
       "ZIndex": 828
     },
     "HandleAdornment": {
-      "CFrame": 160
+      "CFrame": 64
     },
     "Humanoid": {
       "AutoJumpEnabled": 460,
@@ -202,11 +202,11 @@
       "HealthDisplayDistance": 380,
       "HealthDisplayType": 384,
       "HipHeight": 392,
-      "HumanoidRootPart": 1128,
+      "HumanoidRootPart": 448,
       "HumanoidState": 2224,
       "HumanoidStateID": 32,
       "IsWalking": 2630,
-      "Jump": 468,
+      "Jump": 8,
       "JumpHeight": 408,
       "JumpPower": 412,
       "MaxHealth": 416,
@@ -300,7 +300,7 @@
       "WoodPlanks": 21
     },
     "MemEnforcedLRUCache": {
-      "Head": 40
+      "Head": 64
     },
     "MeshPart": {
       "MeshId": 760,
@@ -308,7 +308,7 @@
       "Texture": 808
     },
     "Misc": {
-      "Value": 24,
+      "Value": 32,
       "Adornee": 216,
       "AnimationId": 168,
       "StringLength": 16
@@ -352,7 +352,7 @@
       "NameDisplayDistance": 944,
       "Team": 736,
       "TeamColor": 952,
-      "UserId": 184
+      "UserId": 8
     },
     "PlayerMouse": {
       "Icon": 176,
@@ -361,11 +361,11 @@
     "Primitive": {
       "AssemblyAngularVelocity": 236,
       "AssemblyLinearVelocity": 224,
-      "Material": 590,
+      "Material": 8,
       "Owner": 536,
       "Position": 12,
       "Rotation": 176,
-      "Size": 452,
+      "Size": 200,
       "Flags": 446,
       "Validate": 6
     },
@@ -377,7 +377,7 @@
     },
     "ProximityPrompt": {
       "ActionText": 152,
-      "Enabled": 286,
+      "Enabled": 24,
       "GamepadKeyCode": 260,
       "HoldDuration": 264,
       "KeyCode": 268,
@@ -393,7 +393,7 @@
       "RequireBypass": 0
     },
     "Seat": {
-      "Occupant": 512
+      "Occupant": 152
     },
     "Sky": {
       "MoonAngularSize": 556,
@@ -421,7 +421,7 @@
     },
     "SpawnLocation": {
       "AllowTeamChangeOnTouch": 61,
-      "Enabled": 473,
+      "Enabled": 24,
       "ForcefieldDuration": 464,
       "Neutral": 474,
       "TeamColor": 468
@@ -431,10 +431,10 @@
       "Scale": 172
     },
     "StatsItem": {
-      "Value": 24
+      "Value": 32
     },
     "SunRaysEffect": {
-      "Enabled": 152,
+      "Enabled": 24,
       "Intensity": 160,
       "Spread": 164
     },
@@ -450,7 +450,7 @@
       "RoughnessMap": 368
     },
     "Team": {
-      "BrickColor": 160
+      "BrickColor": 32
     },
     "Terrain": {
       "GrassLength": 472,
@@ -467,7 +467,7 @@
     },
     "Tool": {
       "CanBeDropped": 1184,
-      "Enabled": 1185,
+      "Enabled": 24,
       "Grip": 1172,
       "ManualActivationOnly": 1186,
       "RequiresHandle": 1187,

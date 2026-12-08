@@ -2,22 +2,17 @@
 
 /*                  https://roblox-dump.vercel.app
 
-/*  Total Offsets   :  422
+/*  Total Offsets   :  424
 
-/*  Dumped At       : 16:11 02/12/2026 (GMT)
+/*  Dumped At       : 21:04 08/12/2026 (GMT)
 
-/*  Dumped In       : 175,7s
+/*  Dumped In       : 138,7s
 
 */
 #pragma once
 #include <cstdint>
 
-/* ClientVersion: "version-a6be0dc9d0dd480e" */
-
-struct AirProperties {
-    uintptr_t AirDensity; // 0x18
-    uintptr_t GlobalWind; // 0x3C
-};
+/* ClientVersion: "version-70bb79661b974de9" */
 
 struct AnimationTrack {
     uintptr_t Animation; // 0xA0
@@ -25,11 +20,11 @@ struct AnimationTrack {
     uintptr_t TimePosition; // 0xC0
     uintptr_t Looped; // 0xCD
     uintptr_t Animator; // 0xF8
-    uintptr_t IsPlaying; // 0xA48
+    uintptr_t IsPlaying; // 0xA10
 };
 
 struct Animator {
-    uintptr_t ActiveAnimations; // 0x920
+    uintptr_t ActiveAnimations; // 0x900
 };
 
 struct Atmosphere {
@@ -53,7 +48,7 @@ struct BasePart {
     uintptr_t Locked; // 0x121
     uintptr_t Massless; // 0x122
     uintptr_t Primitive; // 0x178
-    uintptr_t Shape; // 0x1C0
+    uintptr_t Shape; // 0x1A0
 };
 
 struct Beam {
@@ -85,7 +80,7 @@ struct BlurEffect {
 };
 
 struct ByteCode {
-    uintptr_t Pointer; // 0x18
+    uintptr_t Pointer; // 0x10
     uintptr_t Size; // 0x28
 };
 
@@ -94,9 +89,9 @@ struct CachedItem {
 };
 
 struct Camera {
-    uintptr_t Position; // 0x0
-    uintptr_t Rotation; // 0x0
     uintptr_t CameraSubject; // 0xB0
+    uintptr_t Rotation; // 0xC0
+    uintptr_t Position; // 0xE4
     uintptr_t CameraType; // 0x120
     uintptr_t FieldOfView; // 0x128
     uintptr_t Viewport; // 0x284
@@ -123,9 +118,9 @@ struct Clothing {
 
 struct ColorCorrectionEffect {
     uintptr_t Enabled; // 0x98
-    uintptr_t TintColor; // 0xD0
-    uintptr_t Brightness; // 0xDC
-    uintptr_t Contrast; // 0xE4
+    uintptr_t TintColor; // 0xA0
+    uintptr_t Brightness; // 0xAC
+    uintptr_t Contrast; // 0xB0
 };
 
 struct ColorGradingEffect {
@@ -134,19 +129,19 @@ struct ColorGradingEffect {
 };
 
 struct DataModel {
-    uintptr_t CreatorId; // 0x0
-    uintptr_t GameId; // 0x0
-    uintptr_t PlaceId; // 0x0
     uintptr_t ToRenderView2; // 0x8
     uintptr_t ToRenderView3; // 0x28
     uintptr_t JobId; // 0x108
-    uintptr_t Workspace; // 0x168
-    uintptr_t PrimitiveCount; // 0x1A5
-    uintptr_t PlaceVersion; // 0x1BC
-    uintptr_t ToRenderView1; // 0x1D8
+    uintptr_t Workspace; // 0x148
+    uintptr_t CreatorId; // 0x170
+    uintptr_t GameId; // 0x178
+    uintptr_t PlaceId; // 0x180
+    uintptr_t PlaceVersion; // 0x19C
+    uintptr_t ToRenderView1; // 0x1B8
+    uintptr_t PrimitiveCount; // 0x410
     uintptr_t ScriptContext; // 0x440
-    uintptr_t ServerIP; // 0x5A0
-    uintptr_t GameLoaded; // 0x5B8
+    uintptr_t ServerIP; // 0x570
+    uintptr_t GameLoaded; // 0x588
 };
 
 struct DepthOfFieldEffect {
@@ -173,7 +168,7 @@ struct DragDetector {
 
 struct FakeDataModel {
     uintptr_t RealDataModel; // 0x1F8
-    uintptr_t Pointer; // 0x8F64F10
+    uintptr_t Pointer; // 0x8EB6960
 };
 
 struct FileMeshData {
@@ -196,31 +191,27 @@ struct GuiBase2D {
 };
 
 struct GuiObject {
-    uintptr_t ScreenGui_Enabled; // 0x0
     uintptr_t Rotation; // 0xD0
-    uintptr_t Position; // 0x2A8
-    uintptr_t Size; // 0x2C8
-    uintptr_t BackgroundColor3; // 0x2D8
-    uintptr_t BackgroundTransparency; // 0x2E4
-    uintptr_t BorderColor3; // 0x2E4
-    uintptr_t LayoutOrder; // 0x314
-    uintptr_t ZIndex; // 0x33C
-    uintptr_t Image; // 0x670
-    uintptr_t Visible; // 0x72D
-    uintptr_t RichText; // 0x7C8
-    uintptr_t Text; // 0xA30
-    uintptr_t TextColor3; // 0xAE0
-};
-
-struct HandleAdornment {
-    uintptr_t CFrame; // 0x100
+    uintptr_t ScreenGui_Enabled; // 0x490
+    uintptr_t Position; // 0x4D8
+    uintptr_t Size; // 0x4F8
+    uintptr_t BackgroundColor3; // 0x508
+    uintptr_t BackgroundTransparency; // 0x514
+    uintptr_t BorderColor3; // 0x514
+    uintptr_t LayoutOrder; // 0x544
+    uintptr_t ZIndex; // 0x56C
+    uintptr_t Visible; // 0x575
+    uintptr_t Image; // 0x9A8
+    uintptr_t RichText; // 0xBA0
+    uintptr_t Text; // 0xE08
+    uintptr_t TextColor3; // 0xEB8
 };
 
 struct Humanoid {
-    uintptr_t HipHeight; // 0x0
-    uintptr_t WalkTimer; // 0x0
     uintptr_t PlatformStatePointer; // 0x0
+    uintptr_t WalkTimer; // 0x0
     uintptr_t HumanoidStateID; // 0x20
+    uintptr_t AutomaticScalingEnabled; // 0x95
     uintptr_t DisplayName; // 0xA0
     uintptr_t SeatPart; // 0xF0
     uintptr_t MoveToPart; // 0x100
@@ -233,28 +224,28 @@ struct Humanoid {
     uintptr_t HealthDisplayDistance; // 0x17C
     uintptr_t HealthDisplayType; // 0x180
     uintptr_t Health; // 0x184
-    uintptr_t JumpHeight; // 0x198
-    uintptr_t JumpPower; // 0x19C
-    uintptr_t MaxHealth; // 0x1A0
-    uintptr_t MaxSlopeAngle; // 0x1A4
-    uintptr_t NameDisplayDistance; // 0x1A8
-    uintptr_t NameOcclusion; // 0x1AC
-    uintptr_t RigType; // 0x1B8
-    uintptr_t Walkspeed; // 0x1C8
-    uintptr_t AutoJumpEnabled; // 0x1CC
-    uintptr_t AutoRotate; // 0x1CD
-    uintptr_t AutomaticScalingEnabled; // 0x1CE
-    uintptr_t BreakJointsOnDeath; // 0x1D0
-    uintptr_t EvaluateStateMachine; // 0x1D1
-    uintptr_t Jump; // 0x1D4
-    uintptr_t PlatformStand; // 0x1D5
-    uintptr_t RequiresNeck; // 0x1D6
-    uintptr_t Sit; // 0x1D6
-    uintptr_t UseJumpPower; // 0x1D9
+    uintptr_t HipHeight; // 0x188
+    uintptr_t JumpHeight; // 0x194
+    uintptr_t JumpPower; // 0x198
+    uintptr_t MaxHealth; // 0x19C
+    uintptr_t MaxSlopeAngle; // 0x1A0
+    uintptr_t NameDisplayDistance; // 0x1A4
+    uintptr_t NameOcclusion; // 0x1A8
+    uintptr_t RigType; // 0x1B4
+    uintptr_t Walkspeed; // 0x1C4
+    uintptr_t AutoJumpEnabled; // 0x1C8
+    uintptr_t AutoRotate; // 0x1C9
+    uintptr_t BreakJointsOnDeath; // 0x1CC
+    uintptr_t EvaluateStateMachine; // 0x1CD
+    uintptr_t Jump; // 0x1D0
+    uintptr_t PlatformStand; // 0x1D2
+    uintptr_t RequiresNeck; // 0x1D3
+    uintptr_t Sit; // 0x1D3
+    uintptr_t UseJumpPower; // 0x1D6
     uintptr_t WalkspeedCheck; // 0x39C
     uintptr_t HumanoidRootPart; // 0x460
     uintptr_t HumanoidState; // 0x8A8
-    uintptr_t IsWalking; // 0xA3E
+    uintptr_t IsWalking; // 0xA2E
 };
 
 struct Instance {
@@ -266,13 +257,8 @@ struct Instance {
     uintptr_t Parent; // 0x60
     uintptr_t NameContainer; // 0x68
     uintptr_t ChildrenStart; // 0x70
-    uintptr_t ClassBase; // 0x1B8
-    uintptr_t FireTouchInterest; // 0xA028F0
-};
-
-struct JointInstance {
-    uintptr_t Part0; // 0x100
-    uintptr_t Part1; // 0x110
+    uintptr_t ClassBase; // 0x1B0
+    uintptr_t FireTouchInterest; // 0xA44F40
 };
 
 struct LRUHolder {
@@ -288,8 +274,8 @@ struct LRUNode {
 struct Lighting {
     uintptr_t ClockTime; // 0xB0
     uintptr_t Ambient; // 0xB8
-    uintptr_t ColorShift_Bottom; // 0xC4
-    uintptr_t ColorShift_Top; // 0xD0
+    uintptr_t ColorShift_Top; // 0xC4
+    uintptr_t ColorShift_Bottom; // 0xD0
     uintptr_t FogColor; // 0xDC
     uintptr_t OutdoorAmbient; // 0xE8
     uintptr_t Brightness; // 0x100
@@ -299,15 +285,15 @@ struct Lighting {
     uintptr_t FogEnd; // 0x114
     uintptr_t FogStart; // 0x118
     uintptr_t GeographicLatitude; // 0x11C
-    uintptr_t GlobalShadows; // 0x132
-    uintptr_t GradientTop; // 0x140
-    uintptr_t LightColor; // 0x14C
-    uintptr_t LightDirection; // 0x158
-    uintptr_t Source; // 0x164
-    uintptr_t SunPosition; // 0x168
-    uintptr_t MoonPosition; // 0x174
-    uintptr_t GradientBottom; // 0x180
-    uintptr_t Sky; // 0x1B8
+    uintptr_t GlobalShadows; // 0x12C
+    uintptr_t GradientTop; // 0x138
+    uintptr_t LightColor; // 0x144
+    uintptr_t LightDirection; // 0x150
+    uintptr_t Source; // 0x15C
+    uintptr_t SunPosition; // 0x160
+    uintptr_t MoonPosition; // 0x16C
+    uintptr_t GradientBottom; // 0x178
+    uintptr_t Sky; // 0x1B0
 };
 
 struct LocalScript {
@@ -349,9 +335,8 @@ struct MeshContentProvider {
 };
 
 struct MeshPart {
-    uintptr_t MeshSize; // 0x208
-    uintptr_t MeshId; // 0x310
-    uintptr_t Texture; // 0x340
+    uintptr_t MeshId; // 0x2F8
+    uintptr_t Texture; // 0x328
 };
 
 struct Misc {
@@ -359,21 +344,21 @@ struct Misc {
     uintptr_t Value; // 0xA0
     uintptr_t AnimationId; // 0xA8
     uintptr_t Adornee; // 0xD8
-    uintptr_t PrintIdentity; // 0x206C4A0
-    uintptr_t RbxTransportConnection; // 0x7221AB8
-    uintptr_t UnregisteredValueGetSet; // 0x72A7BC8
+    uintptr_t PrintIdentity; // 0x2134930
+    uintptr_t RbxTransportConnection; // 0x74B6E80
+    uintptr_t UnregisteredValueGetSet; // 0x753F150
 };
 
 struct Model {
-    uintptr_t Scale; // 0x134
-    uintptr_t PrimaryPart; // 0x248
+    uintptr_t Scale; // 0x12C
+    uintptr_t PrimaryPart; // 0x240
 };
 
 struct ModuleScript {
     uintptr_t ByteCode; // 0x0
-    uintptr_t Hash; // 0x0
     uintptr_t IsCoreScript; // 0x0
     uintptr_t GUID; // 0xB8
+    uintptr_t Hash; // 0x348
 };
 
 struct MouseService {
@@ -389,38 +374,38 @@ struct Offsets {
 };
 
 struct ParticleEmitter {
-    uintptr_t Texture; // 0x498
-    uintptr_t Acceleration; // 0x4E8
-    uintptr_t Lifetime; // 0x50C
-    uintptr_t RotSpeed; // 0x514
-    uintptr_t Rotation; // 0x51C
-    uintptr_t Speed; // 0x524
-    uintptr_t SpreadAngle; // 0x52C
-    uintptr_t Brightness; // 0x544
-    uintptr_t Drag; // 0x548
-    uintptr_t LightEmission; // 0x560
-    uintptr_t LightInfluence; // 0x564
-    uintptr_t Rate; // 0x570
-    uintptr_t TimeScale; // 0x584
-    uintptr_t VelocityInheritance; // 0x588
-    uintptr_t ZOffset; // 0x58C
+    uintptr_t Texture; // 0x1A8
+    uintptr_t Acceleration; // 0x1C8
+    uintptr_t Lifetime; // 0x1DC
+    uintptr_t RotSpeed; // 0x1E4
+    uintptr_t Rotation; // 0x1EC
+    uintptr_t Speed; // 0x1F4
+    uintptr_t SpreadAngle; // 0x1FC
+    uintptr_t Brightness; // 0x204
+    uintptr_t Drag; // 0x208
+    uintptr_t LightEmission; // 0x220
+    uintptr_t LightInfluence; // 0x224
+    uintptr_t Rate; // 0x230
+    uintptr_t TimeScale; // 0x244
+    uintptr_t VelocityInheritance; // 0x248
+    uintptr_t ZOffset; // 0x24C
 };
 
 struct Player {
-    uintptr_t LocaleId; // 0x0
     uintptr_t UserId; // 0xB8
+    uintptr_t LocaleId; // 0x100
     uintptr_t LocalPlayer; // 0x118
     uintptr_t DisplayName; // 0x120
-    uintptr_t ModelInstance; // 0x2C0
-    uintptr_t Team; // 0x300
-    uintptr_t AccountAge; // 0x384
-    uintptr_t MaxZoomDistance; // 0x390
-    uintptr_t MinZoomDistance; // 0x394
-    uintptr_t CameraMode; // 0x398
-    uintptr_t HealthDisplayDistance; // 0x3C0
-    uintptr_t NameDisplayDistance; // 0x3D0
-    uintptr_t TeamColor; // 0x3D8
-    uintptr_t Mouse; // 0x1330
+    uintptr_t ModelInstance; // 0x2A0
+    uintptr_t Team; // 0x2E0
+    uintptr_t AccountAge; // 0x364
+    uintptr_t MaxZoomDistance; // 0x370
+    uintptr_t MinZoomDistance; // 0x374
+    uintptr_t CameraMode; // 0x378
+    uintptr_t HealthDisplayDistance; // 0x3A0
+    uintptr_t NameDisplayDistance; // 0x3B0
+    uintptr_t TeamColor; // 0x3B8
+    uintptr_t Mouse; // 0x11F0
 };
 
 struct PlayerConfigurer {
@@ -433,6 +418,7 @@ struct PlayerMouse {
 };
 
 struct Primitive {
+    uintptr_t Material; // 0x0
     uintptr_t Validate; // 0x6
     uintptr_t Rotation; // 0xB0
     uintptr_t Position; // 0xD4
@@ -440,8 +426,7 @@ struct Primitive {
     uintptr_t AssemblyAngularVelocity; // 0xEC
     uintptr_t Flags; // 0x1BE
     uintptr_t Size; // 0x1C4
-    uintptr_t Owner; // 0x220
-    uintptr_t Material; // 0x256
+    uintptr_t Owner; // 0x218
 };
 
 struct PrimitiveFlags {
@@ -463,19 +448,28 @@ struct ProximityPrompt {
 };
 
 struct RakNet {
-    uintptr_t ConvertItemEnumToString; // 0x4A838B0
-    uintptr_t RakPeer; // 0x71BC600
+    uintptr_t ConvertItemEnumToString; // 0x4CEAA40
+    uintptr_t ReportNetworkError; // 0x4D97570
+    uintptr_t RakPeer; // 0x744FDF0
 };
 
 struct Raycast {
-    uintptr_t FastClusterEntity; // 0x7220F20
+    uintptr_t FastClusterEntity; // 0x74B61E0
 };
 
 struct RbxTransport {
-    uintptr_t ClientSend; // 0x3FF1330
-    uintptr_t GetConnectionErrorName; // 0x5550180
-    uintptr_t RtcAppConnection; // 0x71B04B8
-    uintptr_t RbxTransportConnection; // 0x7221AB8
+    uintptr_t ClientSend; // 0x4189E70
+    uintptr_t FailureFallbackToRbxTransport; // 0x6A1C015
+    uintptr_t RtcAppConnection; // 0x743A6F0
+    uintptr_t RbxTransportConnection; // 0x74B6E80
+};
+
+struct RemoteEvent {
+    uintptr_t FireServer; // 0x3AC3BF0
+    uintptr_t FireClient; // 0x3AC3D80
+    uintptr_t FireAllClients; // 0x3AC3FA0
+    uintptr_t InvokeServer; // 0x3B8E9D0
+    uintptr_t InvokeClient; // 0x3B8ECD0
 };
 
 struct RenderJob {
@@ -492,8 +486,8 @@ struct RenderView {
 };
 
 struct RunService {
-    uintptr_t HeartbeatFPS; // 0xDC
-    uintptr_t HeartbeatTask; // 0x1F8
+    uintptr_t HeartbeatFPS; // 0xF2
+    uintptr_t HeartbeatTask; // 0x14B80
 };
 
 struct Script {
@@ -507,8 +501,8 @@ struct ScriptContext {
     uintptr_t VTableSubSlot; // 0x98
     uintptr_t LuaState; // 0x200
     uintptr_t LuaStateAlt; // 0x208
-    uintptr_t VTable; // 0x7198958
     uintptr_t VTableSub; // 0x726A228
+    uintptr_t VTable; // 0x742C360
 };
 
 struct Seat {
@@ -528,22 +522,24 @@ struct Sky {
     uintptr_t SunAngularSize; // 0x224
     uintptr_t MoonAngularSize; // 0x22C
     uintptr_t StarCount; // 0x230
-    uintptr_t DrawCubeCall; // 0x3CCF420
-    uintptr_t DrawSkyEnv; // 0x3CCF420
-    uintptr_t DrawSkyPixel; // 0x3CCF420
-    uintptr_t DrawStars; // 0x3CCF420
-    uintptr_t DrawSun; // 0x3CCF420
+    uintptr_t CubeTextures; // 0x3E53340
+    uintptr_t SkyThread; // 0x3E535E0
+    uintptr_t DrawCubeCall; // 0x3E56E10
+    uintptr_t DrawSkyEnv; // 0x3E56E10
+    uintptr_t DrawSkyPixel; // 0x3E56E10
+    uintptr_t DrawStars; // 0x3E56E10
+    uintptr_t DrawSun; // 0x3E56E10
 };
 
 struct Sound {
     uintptr_t SoundId; // 0xB0
     uintptr_t SoundGroup; // 0xD0
-    uintptr_t PlaybackSpeed; // 0xFC
-    uintptr_t RollOffMaxDistance; // 0x100
-    uintptr_t RollOffMinDistance; // 0x104
-    uintptr_t Volume; // 0x110
-    uintptr_t Looped; // 0x115
-    uintptr_t IsPlaying; // 0x118
+    uintptr_t PlaybackSpeed; // 0x10C
+    uintptr_t RollOffMaxDistance; // 0x110
+    uintptr_t RollOffMinDistance; // 0x114
+    uintptr_t Volume; // 0x120
+    uintptr_t Looped; // 0x12D
+    uintptr_t IsPlaying; // 0x130
 };
 
 struct SpawnLocation {
@@ -560,7 +556,7 @@ struct SpecialMesh {
 };
 
 struct StatsItem {
-    uintptr_t Value; // 0x98
+    uintptr_t Value; // 0x30E0
 };
 
 struct SunRaysEffect {
@@ -582,15 +578,15 @@ struct SurfaceAppearance {
 };
 
 struct Task {
-    uintptr_t TaskWait; // 0x2075060
+    uintptr_t TaskWait; // 0x213D4F0
 };
 
 struct TaskScheduler {
     uintptr_t JobName; // 0x18
+    uintptr_t MaxFPS; // 0xB0
     uintptr_t JobStart; // 0xC8
     uintptr_t JobEnd; // 0xD0
-    uintptr_t MaxFPS; // 0x1000
-    uintptr_t Pointer; // 0x8F17A58
+    uintptr_t Pointer; // 0x8E4D7B8
 };
 
 struct Team {
@@ -604,7 +600,7 @@ struct Terrain {
     uintptr_t WaterTransparency; // 0x1E4
     uintptr_t WaterWaveSize; // 0x1E8
     uintptr_t WaterWaveSpeed; // 0x1EC
-    uintptr_t MaterialColors; // 0x4A8
+    uintptr_t MaterialColors; // 0x4A0
 };
 
 struct Textures {
@@ -613,17 +609,17 @@ struct Textures {
 };
 
 struct Tool {
-    uintptr_t RequiresHandle; // 0x95
-    uintptr_t TextureId; // 0x350
-    uintptr_t Tooltip; // 0x458
-    uintptr_t Grip; // 0x49C
-    uintptr_t CanBeDropped; // 0x4A8
-    uintptr_t Enabled; // 0x4A9
-    uintptr_t ManualActivationOnly; // 0x4AA
+    uintptr_t Enabled; // 0x95
+    uintptr_t TextureId; // 0x348
+    uintptr_t CanBeDropped; // 0x365
+    uintptr_t Tooltip; // 0x450
+    uintptr_t Grip; // 0x494
+    uintptr_t ManualActivationOnly; // 0x4A2
+    uintptr_t RequiresHandle; // 0x4A3
 };
 
 struct UnionOperation {
-    uintptr_t AssetId; // 0x310
+    uintptr_t AssetId; // 0x2F8
 };
 
 struct UserInputService {
@@ -643,7 +639,7 @@ struct VisualEngine {
     uintptr_t FakeDataModel; // 0xAF0
     uintptr_t Dimensions; // 0xB10
     uintptr_t RenderView; // 0xC50
-    uintptr_t Pointer; // 0x8A07518
+    uintptr_t Pointer; // 0x8942E38
 };
 
 struct Weld {
@@ -662,17 +658,17 @@ struct WindowInputState {
 };
 
 struct Workspace {
-    uintptr_t World; // 0x408
-    uintptr_t CurrentCamera; // 0x4A8
-    uintptr_t DistributedGameTime; // 0x4C8
-    uintptr_t ReadOnlyGravity; // 0x9F8
+    uintptr_t World; // 0x3F8
+    uintptr_t CurrentCamera; // 0x4A0
+    uintptr_t DistributedGameTime; // 0x4C0
+    uintptr_t ReadOnlyGravity; // 0x9D0
 };
 
 struct World {
-    uintptr_t FallenPartsDestroyHeight; // 0x204
-    uintptr_t Gravity; // 0x210
-    uintptr_t AirProperties; // 0x228
-    uintptr_t Primitives; // 0x298
-    uintptr_t worldStepsPerSec; // 0x870
+    uintptr_t FallenPartsDestroyHeight; // 0x20C
+    uintptr_t Gravity; // 0x218
+    uintptr_t AirProperties; // 0x230
+    uintptr_t Primitives; // 0x2A0
+    uintptr_t worldStepsPerSec; // 0x868
 };
 

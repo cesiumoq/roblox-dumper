@@ -1,22 +1,92 @@
 {
- "version": "version-a6be0dc9d0dd480e",
- "time": "2026-12-02 17:11:02",
- "total": 422,
+ "version": "version-70bb79661b974de9",
+ "time": "2026-12-08 22:04:24",
+ "total": 424,
  "classes": {
-  "AirProperties": {
-   "AirDensity": "0x18",
-   "GlobalWind": "0x3C"
+  "Task": {
+   "TaskWait": "0x213D4F0"
+  },
+  "Instance": {
+   "ChildrenEnd": "0x8",
+   "ChildrenStart": "0x70",
+   "ClassBase": "0x1B0",
+   "ClassDescriptor": "0x18",
+   "ClassName": "0x8",
+   "FireTouchInterest": "0xA44F40",
+   "Name": "0x0",
+   "NameContainer": "0x68",
+   "Parent": "0x60",
+   "This": "0x8"
+  },
+  "ScriptContext": {
+   "LuaState": "0x200",
+   "LuaStateAlt": "0x208",
+   "RequireBypass": "0x0",
+   "VTable": "0x742C360",
+   "VTableSub": "0x726A228",
+   "VTableSubSlot": "0x98"
+  },
+  "Raycast": {
+   "FastClusterEntity": "0x74B61E0"
+  },
+  "RbxTransport": {
+   "ClientSend": "0x4189E70",
+   "FailureFallbackToRbxTransport": "0x6A1C015",
+   "RbxTransportConnection": "0x74B6E80",
+   "RtcAppConnection": "0x743A6F0"
+  },
+  "RemoteEvent": {
+   "FireAllClients": "0x3AC3FA0",
+   "FireClient": "0x3AC3D80",
+   "FireServer": "0x3AC3BF0",
+   "InvokeClient": "0x3B8ECD0",
+   "InvokeServer": "0x3B8E9D0"
+  },
+  "Sky": {
+   "CubeTextures": "0x3E53340",
+   "DrawCubeCall": "0x3E56E10",
+   "DrawSkyEnv": "0x3E56E10",
+   "DrawSkyPixel": "0x3E56E10",
+   "DrawStars": "0x3E56E10",
+   "DrawSun": "0x3E56E10",
+   "MoonAngularSize": "0x22C",
+   "MoonTextureId": "0xB0",
+   "SkyThread": "0x3E535E0",
+   "SkyboxBk": "0xE0",
+   "SkyboxDn": "0x110",
+   "SkyboxFt": "0x140",
+   "SkyboxLf": "0x170",
+   "SkyboxOrientation": "0x220",
+   "SkyboxRt": "0x1A0",
+   "SkyboxUp": "0x1D0",
+   "StarCount": "0x230",
+   "SunAngularSize": "0x224",
+   "SunTextureId": "0x200"
+  },
+  "RakNet": {
+   "ConvertItemEnumToString": "0x4CEAA40",
+   "RakPeer": "0x744FDF0",
+   "ReportNetworkError": "0x4D97570"
+  },
+  "Misc": {
+   "Adornee": "0xD8",
+   "AnimationId": "0xA8",
+   "PrintIdentity": "0x2134930",
+   "RbxTransportConnection": "0x74B6E80",
+   "StringLength": "0x10",
+   "UnregisteredValueGetSet": "0x753F150",
+   "Value": "0xA0"
   },
   "AnimationTrack": {
    "Animation": "0xA0",
    "Animator": "0xF8",
-   "IsPlaying": "0xA48",
+   "IsPlaying": "0xA10",
    "Looped": "0xCD",
    "Speed": "0xBC",
    "TimePosition": "0xC0"
   },
   "Animator": {
-   "ActiveAnimations": "0x920"
+   "ActiveAnimations": "0x900"
   },
   "Atmosphere": {
    "Color": "0xA0",
@@ -36,7 +106,7 @@
    "Massless": "0x122",
    "Primitive": "0x178",
    "Reflectance": "0xF4",
-   "Shape": "0x1C0",
+   "Shape": "0x1A0",
    "Transparency": "0x118"
   },
   "Beam": {
@@ -65,7 +135,7 @@
    "Size": "0xA0"
   },
   "ByteCode": {
-   "Pointer": "0x18",
+   "Pointer": "0x10",
    "Size": "0x28"
   },
   "CachedItem": {
@@ -76,8 +146,8 @@
    "CameraType": "0x120",
    "FieldOfView": "0x128",
    "ImagePlaneDepth": "0x2D4",
-   "Position": "0x0",
-   "Rotation": "0x0",
+   "Position": "0xE4",
+   "Rotation": "0xC0",
    "Viewport": "0x284",
    "ViewportSize": "0x2C4"
   },
@@ -96,29 +166,29 @@
    "Template": "0xE8"
   },
   "ColorCorrectionEffect": {
-   "Brightness": "0xDC",
-   "Contrast": "0xE4",
+   "Brightness": "0xAC",
+   "Contrast": "0xB0",
    "Enabled": "0x98",
-   "TintColor": "0xD0"
+   "TintColor": "0xA0"
   },
   "ColorGradingEffect": {
    "Enabled": "0x98",
    "TonemapperPreset": "0xA0"
   },
   "DataModel": {
-   "CreatorId": "0x0",
-   "GameId": "0x0",
-   "GameLoaded": "0x5B8",
+   "CreatorId": "0x170",
+   "GameId": "0x178",
+   "GameLoaded": "0x588",
    "JobId": "0x108",
-   "PlaceId": "0x0",
-   "PlaceVersion": "0x1BC",
-   "PrimitiveCount": "0x1A5",
+   "PlaceId": "0x180",
+   "PlaceVersion": "0x19C",
+   "PrimitiveCount": "0x410",
    "ScriptContext": "0x440",
-   "ServerIP": "0x5A0",
-   "ToRenderView1": "0x1D8",
+   "ServerIP": "0x570",
+   "ToRenderView1": "0x1B8",
    "ToRenderView2": "0x8",
    "ToRenderView3": "0x28",
-   "Workspace": "0x168"
+   "Workspace": "0x148"
   },
   "DepthOfFieldEffect": {
    "Enabled": "0x98",
@@ -141,8 +211,11 @@
    "Responsiveness": "0x288"
   },
   "FakeDataModel": {
-   "Pointer": "0x8F64F10",
+   "Pointer": "0x8EB6960",
    "RealDataModel": "0x1F8"
+  },
+  "Functions": {
+   "PrintIdentity": "0x4380FD0"
   },
   "FileMeshData": {
    "AABBMax": "0x18C",
@@ -158,79 +231,60 @@
    "AbsoluteSize": "0x0"
   },
   "GuiObject": {
-   "BackgroundColor3": "0x2D8",
-   "BackgroundTransparency": "0x2E4",
-   "BorderColor3": "0x2E4",
-   "Image": "0x670",
-   "LayoutOrder": "0x314",
-   "Position": "0x2A8",
-   "RichText": "0x7C8",
+   "BackgroundColor3": "0x508",
+   "BackgroundTransparency": "0x514",
+   "BorderColor3": "0x514",
+   "Image": "0x9A8",
+   "LayoutOrder": "0x544",
+   "Position": "0x4D8",
+   "RichText": "0xBA0",
    "Rotation": "0xD0",
-   "ScreenGui_Enabled": "0x0",
-   "Size": "0x2C8",
-   "Text": "0xA30",
-   "TextColor3": "0xAE0",
-   "Visible": "0x72D",
-   "ZIndex": "0x33C"
-  },
-  "HandleAdornment": {
-   "CFrame": "0x100"
+   "ScreenGui_Enabled": "0x490",
+   "Size": "0x4F8",
+   "Text": "0xE08",
+   "TextColor3": "0xEB8",
+   "Visible": "0x575",
+   "ZIndex": "0x56C"
   },
   "Humanoid": {
-   "AutoJumpEnabled": "0x1CC",
-   "AutoRotate": "0x1CD",
-   "AutomaticScalingEnabled": "0x1CE",
-   "BreakJointsOnDeath": "0x1D0",
+   "AutoJumpEnabled": "0x1C8",
+   "AutoRotate": "0x1C9",
+   "AutomaticScalingEnabled": "0x95",
+   "BreakJointsOnDeath": "0x1CC",
    "CameraOffset": "0x110",
    "DisplayDistanceType": "0x174",
    "DisplayName": "0xA0",
-   "EvaluateStateMachine": "0x1D1",
+   "EvaluateStateMachine": "0x1CD",
    "FloorMaterial": "0x178",
    "Health": "0x184",
    "HealthDisplayDistance": "0x17C",
    "HealthDisplayType": "0x180",
-   "HipHeight": "0x0",
+   "HipHeight": "0x188",
    "HumanoidRootPart": "0x460",
    "HumanoidState": "0x8A8",
    "HumanoidStateID": "0x20",
-   "IsWalking": "0xA3E",
-   "Jump": "0x1D4",
-   "JumpHeight": "0x198",
-   "JumpPower": "0x19C",
-   "MaxHealth": "0x1A0",
-   "MaxSlopeAngle": "0x1A4",
+   "IsWalking": "0xA2E",
+   "Jump": "0x1D0",
+   "JumpHeight": "0x194",
+   "JumpPower": "0x198",
+   "MaxHealth": "0x19C",
+   "MaxSlopeAngle": "0x1A0",
    "MoveDirection": "0x134",
    "MoveToPart": "0x100",
    "MoveToPoint": "0x158",
-   "NameDisplayDistance": "0x1A8",
-   "NameOcclusion": "0x1AC",
-   "PlatformStand": "0x1D5",
+   "NameDisplayDistance": "0x1A4",
+   "NameOcclusion": "0x1A8",
+   "PlatformStand": "0x1D2",
    "PlatformStatePointer": "0x0",
-   "RequiresNeck": "0x1D6",
-   "RigType": "0x1B8",
+   "RequiresNeck": "0x1D3",
+   "RigType": "0x1B4",
    "SeatPart": "0xF0",
-   "Sit": "0x1D6",
+   "Sit": "0x1D3",
    "TargetPoint": "0x140",
-   "UseJumpPower": "0x1D9",
+   "UseJumpPower": "0x1D6",
    "WalkTimer": "0x0",
-   "Walkspeed": "0x1C8",
+   "Walkspeed": "0x1C4",
    "WalkspeedCheck": "0x39C"
-  },
-  "Instance": {
-   "ChildrenEnd": "0x8",
-   "ChildrenStart": "0x70",
-   "ClassBase": "0x1B8",
-   "ClassDescriptor": "0x18",
-   "ClassName": "0x8",
-   "FireTouchInterest": "0xA028F0",
-   "Name": "0x0",
-   "NameContainer": "0x68",
-   "Parent": "0x60",
-   "This": "0x8"
-  },
-  "JointInstance": {
-   "Part0": "0x100",
-   "Part1": "0x110"
   },
   "LRUHolder": {
    "MemEnforcedLRUCache": "0x20"
@@ -244,8 +298,8 @@
    "Ambient": "0xB8",
    "Brightness": "0x100",
    "ClockTime": "0xB0",
-   "ColorShift_Bottom": "0xC4",
-   "ColorShift_Top": "0xD0",
+   "ColorShift_Bottom": "0xD0",
+   "ColorShift_Top": "0xC4",
    "EnvironmentDiffuseScale": "0x104",
    "EnvironmentSpecularScale": "0x108",
    "ExposureCompensation": "0x10C",
@@ -253,16 +307,16 @@
    "FogEnd": "0x114",
    "FogStart": "0x118",
    "GeographicLatitude": "0x11C",
-   "GlobalShadows": "0x132",
-   "GradientBottom": "0x180",
-   "GradientTop": "0x140",
-   "LightColor": "0x14C",
-   "LightDirection": "0x158",
-   "MoonPosition": "0x174",
+   "GlobalShadows": "0x12C",
+   "GradientBottom": "0x178",
+   "GradientTop": "0x138",
+   "LightColor": "0x144",
+   "LightDirection": "0x150",
+   "MoonPosition": "0x16C",
    "OutdoorAmbient": "0xE8",
-   "Sky": "0x1B8",
-   "Source": "0x164",
-   "SunPosition": "0x168"
+   "Sky": "0x1B0",
+   "Source": "0x15C",
+   "SunPosition": "0x160"
   },
   "LocalScript": {
    "ByteCode": "0x0",
@@ -299,27 +353,17 @@
    "LRUHolder": "0xC0"
   },
   "MeshPart": {
-   "MeshId": "0x310",
-   "MeshSize": "0x208",
-   "Texture": "0x340"
-  },
-  "Misc": {
-   "Adornee": "0xD8",
-   "AnimationId": "0xA8",
-   "PrintIdentity": "0x206C4A0",
-   "RbxTransportConnection": "0x7221AB8",
-   "StringLength": "0x10",
-   "UnregisteredValueGetSet": "0x72A7BC8",
-   "Value": "0xA0"
+   "MeshId": "0x2F8",
+   "Texture": "0x328"
   },
   "Model": {
-   "PrimaryPart": "0x248",
-   "Scale": "0x134"
+   "PrimaryPart": "0x240",
+   "Scale": "0x12C"
   },
   "ModuleScript": {
    "ByteCode": "0x0",
    "GUID": "0xB8",
-   "Hash": "0x0",
+   "Hash": "0x348",
    "IsCoreScript": "0x0"
   },
   "MouseService": {
@@ -328,37 +372,41 @@
    "MousePosition": "0xBC",
    "SensitivityPointer": "0x0"
   },
+  "Offsets": {
+   "AirDensity": "0x18",
+   "GlobalWind": "0x3C"
+  },
   "ParticleEmitter": {
-   "Acceleration": "0x4E8",
-   "Brightness": "0x544",
-   "Drag": "0x548",
-   "Lifetime": "0x50C",
-   "LightEmission": "0x560",
-   "LightInfluence": "0x564",
-   "Rate": "0x570",
-   "RotSpeed": "0x514",
-   "Rotation": "0x51C",
-   "Speed": "0x524",
-   "SpreadAngle": "0x52C",
-   "Texture": "0x498",
-   "TimeScale": "0x584",
-   "VelocityInheritance": "0x588",
-   "ZOffset": "0x58C"
+   "Acceleration": "0x1C8",
+   "Brightness": "0x204",
+   "Drag": "0x208",
+   "Lifetime": "0x1DC",
+   "LightEmission": "0x220",
+   "LightInfluence": "0x224",
+   "Rate": "0x230",
+   "RotSpeed": "0x1E4",
+   "Rotation": "0x1EC",
+   "Speed": "0x1F4",
+   "SpreadAngle": "0x1FC",
+   "Texture": "0x1A8",
+   "TimeScale": "0x244",
+   "VelocityInheritance": "0x248",
+   "ZOffset": "0x24C"
   },
   "Player": {
-   "AccountAge": "0x384",
-   "CameraMode": "0x398",
+   "AccountAge": "0x364",
+   "CameraMode": "0x378",
    "DisplayName": "0x120",
-   "HealthDisplayDistance": "0x3C0",
+   "HealthDisplayDistance": "0x3A0",
    "LocalPlayer": "0x118",
-   "LocaleId": "0x0",
-   "MaxZoomDistance": "0x390",
-   "MinZoomDistance": "0x394",
-   "ModelInstance": "0x2C0",
-   "Mouse": "0x1330",
-   "NameDisplayDistance": "0x3D0",
-   "Team": "0x300",
-   "TeamColor": "0x3D8",
+   "LocaleId": "0x100",
+   "MaxZoomDistance": "0x370",
+   "MinZoomDistance": "0x374",
+   "ModelInstance": "0x2A0",
+   "Mouse": "0x11F0",
+   "NameDisplayDistance": "0x3B0",
+   "Team": "0x2E0",
+   "TeamColor": "0x3B8",
    "UserId": "0xB8"
   },
   "PlayerConfigurer": {
@@ -372,8 +420,8 @@
    "AssemblyAngularVelocity": "0xEC",
    "AssemblyLinearVelocity": "0xE0",
    "Flags": "0x1BE",
-   "Material": "0x256",
-   "Owner": "0x220",
+   "Material": "0x0",
+   "Owner": "0x218",
    "Position": "0xD4",
    "Rotation": "0xB0",
    "Size": "0x1C4",
@@ -407,53 +455,26 @@
    "VisualEngine": "0x0"
   },
   "RunService": {
-   "HeartbeatFPS": "0xDC",
-   "HeartbeatTask": "0x1F8"
+   "HeartbeatFPS": "0xF2",
+   "HeartbeatTask": "0x14B80"
   },
   "Script": {
    "ByteCode": "0x0",
    "GUID": "0xB8",
    "Hash": "0x188"
   },
-  "ScriptContext": {
-   "LuaState": "0x200",
-   "LuaStateAlt": "0x208",
-   "RequireBypass": "0x0",
-   "VTable": "0x7198958",
-   "VTableSub": "0x726A228",
-   "VTableSubSlot": "0x98"
-  },
   "Seat": {
    "Occupant": "0x200"
   },
-  "Sky": {
-   "DrawCubeCall": "0x3CCF420",
-   "DrawSkyEnv": "0x3CCF420",
-   "DrawSkyPixel": "0x3CCF420",
-   "DrawStars": "0x3CCF420",
-   "DrawSun": "0x3CCF420",
-   "MoonAngularSize": "0x22C",
-   "MoonTextureId": "0xB0",
-   "SkyboxBk": "0xE0",
-   "SkyboxDn": "0x110",
-   "SkyboxFt": "0x140",
-   "SkyboxLf": "0x170",
-   "SkyboxOrientation": "0x220",
-   "SkyboxRt": "0x1A0",
-   "SkyboxUp": "0x1D0",
-   "StarCount": "0x230",
-   "SunAngularSize": "0x224",
-   "SunTextureId": "0x200"
-  },
   "Sound": {
-   "IsPlaying": "0x118",
-   "Looped": "0x115",
-   "PlaybackSpeed": "0xFC",
-   "RollOffMaxDistance": "0x100",
-   "RollOffMinDistance": "0x104",
+   "IsPlaying": "0x130",
+   "Looped": "0x12D",
+   "PlaybackSpeed": "0x10C",
+   "RollOffMaxDistance": "0x110",
+   "RollOffMinDistance": "0x114",
    "SoundGroup": "0xD0",
    "SoundId": "0xB0",
-   "Volume": "0x110"
+   "Volume": "0x120"
   },
   "SpawnLocation": {
    "AllowTeamChangeOnTouch": "0x3D",
@@ -467,7 +488,7 @@
    "Scale": "0xAC"
   },
   "StatsItem": {
-   "Value": "0x98"
+   "Value": "0x30E0"
   },
   "SunRaysEffect": {
    "Enabled": "0x98",
@@ -489,15 +510,15 @@
    "JobEnd": "0xD0",
    "JobName": "0x18",
    "JobStart": "0xC8",
-   "MaxFPS": "0x1000",
-   "Pointer": "0x8F17A58"
+   "MaxFPS": "0xB0",
+   "Pointer": "0x8E4D7B8"
   },
   "Team": {
    "BrickColor": "0xA0"
   },
   "Terrain": {
    "GrassLength": "0x1D8",
-   "MaterialColors": "0x4A8",
+   "MaterialColors": "0x4A0",
    "WaterColor": "0x1C8",
    "WaterReflectance": "0x1E0",
    "WaterTransparency": "0x1E4",
@@ -509,16 +530,16 @@
    "Texture_Texture": "0x1C8"
   },
   "Tool": {
-   "CanBeDropped": "0x4A8",
-   "Enabled": "0x4A9",
-   "Grip": "0x49C",
-   "ManualActivationOnly": "0x4AA",
-   "RequiresHandle": "0x95",
-   "TextureId": "0x350",
-   "Tooltip": "0x458"
+   "CanBeDropped": "0x365",
+   "Enabled": "0x95",
+   "Grip": "0x494",
+   "ManualActivationOnly": "0x4A2",
+   "RequiresHandle": "0x4A3",
+   "TextureId": "0x348",
+   "Tooltip": "0x450"
   },
   "UnionOperation": {
-   "AssetId": "0x310"
+   "AssetId": "0x2F8"
   },
   "UserInputService": {
    "WindowInputState": "0x288"
@@ -533,9 +554,13 @@
   "VisualEngine": {
    "Dimensions": "0xB10",
    "FakeDataModel": "0xAF0",
-   "Pointer": "0x8A07518",
+   "Pointer": "0x8942E38",
    "RenderView": "0xC50",
    "ViewMatrix": "0x1B0"
+  },
+  "Weld": {
+   "Part0": "0x100",
+   "Part1": "0x110"
   },
   "WeldConstraint": {
    "Part0": "0xA0",
@@ -546,44 +571,17 @@
    "CurrentTextBox": "0x48"
   },
   "Workspace": {
-   "CurrentCamera": "0x4A8",
-   "DistributedGameTime": "0x4C8",
-   "ReadOnlyGravity": "0x9F8",
-   "World": "0x408"
+   "CurrentCamera": "0x4A0",
+   "DistributedGameTime": "0x4C0",
+   "ReadOnlyGravity": "0x9D0",
+   "World": "0x3F8"
   },
   "World": {
-   "AirProperties": "0x228",
-   "FallenPartsDestroyHeight": "0x204",
-   "Gravity": "0x210",
-   "Primitives": "0x298",
-   "worldStepsPerSec": "0x870"
-  },
-  "Task": {
-   "TaskWait": "0x2075060"
-  },
-  "Raycast": {
-   "FastClusterEntity": "0x7220F20"
-  },
-  "RbxTransport": {
-   "ClientSend": "0x3FF1330",
-   "GetConnectionErrorName": "0x5550180",
-   "RbxTransportConnection": "0x7221AB8",
-   "RtcAppConnection": "0x71B04B8"
-  },
-  "RakNet": {
-   "ConvertItemEnumToString": "0x4A838B0",
-   "RakPeer": "0x71BC600"
-  },
-  "Functions": {
-   "PrintIdentity": "0x4380FD0"
-  },
-  "Offsets": {
-   "AirDensity": "0x18",
-   "GlobalWind": "0x3C"
-  },
-  "Weld": {
-   "Part0": "0x100",
-   "Part1": "0x110"
+   "AirProperties": "0x230",
+   "FallenPartsDestroyHeight": "0x20C",
+   "Gravity": "0x218",
+   "Primitives": "0x2A0",
+   "worldStepsPerSec": "0x868"
   }
  }
 }

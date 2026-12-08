@@ -1,12 +1,12 @@
-/* fast-port of the IDA dumper (no IDA) - 2026-12-02 17:11
+/* fast-port of the IDA dumper (no IDA) - 2026-12-08 22:04
 Roblox Version:   0.0.0.0
-Total Offsets:    19 */
+Total Offsets:    27 */
 
 namespace Task {
     // TaskDefer: only 0 xrefs
     // TaskSpawn: only 0 xrefs
     // TaskDelay: only 0 xrefs
-    TaskWait = REBASE(0x2075060);
+    TaskWait = REBASE(0x213D4F0);
     // TaskDesynchronize: NO STRING
     // TaskCancel: NO STRING
     // TaskSynchronize: NO STRING
@@ -20,12 +20,12 @@ namespace Instance {
     // InstanceFindFirstChildOfClass: only 0 xrefs
     // InstanceGetChildren: only 0 xrefs
     // InstanceIndex: NO STRING
-    FireTouchInterest = REBASE(0xA028F0);
+    FireTouchInterest = REBASE(0xA44F40);
     // FireProximityPrompt: only 0 xrefs
 }
 
 namespace ScriptContext {
-    VTable = REBASE(0x7198958);
+    VTable = REBASE(0x742C360);
 }
 
 namespace EngineMisc {
@@ -35,59 +35,59 @@ namespace EngineMisc {
 namespace Raycast {
     // ShapeCast: NO STRING
     // SphereCast: NO STRING
-    FastClusterEntity = REBASE(0x7220F20);
+    FastClusterEntity = REBASE(0x74B61E0);
 }
 
 namespace RbxTransport {
-    RbxTransportConnection = REBASE(0x7221AB8);
-    RtcAppConnection = REBASE(0x71B04B8);
-    ClientSend = REBASE(0x3FF1330);
+    RbxTransportConnection = REBASE(0x74B6E80);
+    RtcAppConnection = REBASE(0x743A6F0);
+    ClientSend = REBASE(0x4189E70);
     // AppReceive: NO STRING
     // AppReceiveMaxBytes: NO STRING
-    // FailureFallbackToRbxTransport: NO GLOBAL
+    FailureFallbackToRbxTransport = REBASE(0x6A1C015);
     // UseRbxTransportClient: NO GLOBAL
-    GetConnectionErrorName = REBASE(0x5550180);
-    RtcAppConnection = REBASE(0x71B04B8);
+    // GetConnectionErrorName: only 0 xrefs
+    RtcAppConnection = REBASE(0x743A6F0);
 }
 
 namespace RemoteEvent {
-    // FireServer: only 0 xrefs
-    // FireClient: only 0 xrefs
-    // FireAllClients: only 0 xrefs
-    // InvokeServer: only 0 xrefs
-    // InvokeClient: only 0 xrefs
+    FireServer = REBASE(0x3AC3BF0);
+    FireClient = REBASE(0x3AC3D80);
+    FireAllClients = REBASE(0x3AC3FA0);
+    InvokeServer = REBASE(0x3B8E9D0);
+    InvokeClient = REBASE(0x3B8ECD0);
 }
 
 namespace Sky {
-    DrawCubeCall = REBASE(0x3CCF420);
-    DrawSkyPixel = REBASE(0x3CCF420);
-    DrawSkyEnv = REBASE(0x3CCF420);
-    DrawSun = REBASE(0x3CCF420);
-    DrawStars = REBASE(0x3CCF420);
-    // SkyThread: only 0 xrefs
-    // CubeTextures: only 0 xrefs
+    DrawCubeCall = REBASE(0x3E56E10);
+    DrawSkyPixel = REBASE(0x3E56E10);
+    DrawSkyEnv = REBASE(0x3E56E10);
+    DrawSun = REBASE(0x3E56E10);
+    DrawStars = REBASE(0x3E56E10);
+    SkyThread = REBASE(0x3E535E0);
+    CubeTextures = REBASE(0x3E53340);
     // SkyGroup: NO GLOBAL
 }
 
 namespace RakNet {
     // Receive: NO STRING
-    // ReportNetworkError: only 0 xrefs
+    ReportNetworkError = REBASE(0x4D97570);
     // HandleConnectionState: NO STRING
     // ProcessNetworkPacket: only 0 xrefs
     // SendPacketsToSelf: NO STRING
     // RakPeerReceive: NO STRING
-    RakPeer = REBASE(0x71BC600);
-    ConvertItemEnumToString = REBASE(0x4A838B0);
+    RakPeer = REBASE(0x744FDF0);
+    ConvertItemEnumToString = REBASE(0x4CEAA40);
     // UpdateNetworkLoop: NO STRING
     // UpdateNetworkLoop: NO STRING
 }
 
 namespace Misc {
-    RbxTransportConnection = REBASE(0x7221AB8);
+    RbxTransportConnection = REBASE(0x74B6E80);
     // EnableLoadModule: NO GLOBAL
-    UnregisteredValueGetSet = REBASE(0x72A7BC8);
+    UnregisteredValueGetSet = REBASE(0x753F150);
     // LockViolationInstanceCrash: NO GLOBAL
     // LockViolationScriptCrash: NO GLOBAL
-    PrintIdentity = REBASE(0x206C4A0);
+    PrintIdentity = REBASE(0x2134930);
 }
 

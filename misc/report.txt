@@ -2,9 +2,9 @@ SWC Dumper - rapport
 ====================
 
 Classe               Champ                          Valeur       Methode     Detail
-TaskScheduler        Pointer                        0x831e430    STATIC      ancre string, cands=0x831e430, 0x8f17c70
-FakeDataModel        Pointer                        0x85af4b8    STATIC      vftable=0x7280950 score=1.6 accessors=1 refs=3 bonus=0 | top3=0x85af4b8, 0x85af090, 0x85b01e8
-VisualEngine         Pointer                        0x85af4b8    STATIC      vftable=0x721d990 score=1.6 accessors=1 refs=3 bonus=0 | top3=0x85af4b8, 0x85af090, 0x85b01e8
+TaskScheduler        Pointer                        0x8603598    STATIC      ancre string, cands=0x8603598, 0x9aaeb50
+FakeDataModel        Pointer                        0x88b5a68    STATIC      vftable=0x7517260 score=1.6 accessors=1 refs=3 bonus=0 | top3=0x88b5a68, 0x88b5638, 0x88b6798
+VisualEngine         Pointer                        0x88b5a68    STATIC      vftable=0x74b29e0 score=1.6 accessors=1 refs=3 bonus=0 | top3=0x88b5a68, 0x88b5638, 0x88b6798
 FFlags               AANullRolloutTest              -            FAIL        string/ref introuvable
 FFlags               ACEAnimationFromVideoCreatorServiceWithAssetImport -            FAIL        string/ref introuvable
 FFlags               ACSDeserializeSkipRobloxSerializable -            FAIL        string/ref introuvable
@@ -15743,7 +15743,7 @@ FFlags               shrinkStepsForLargeStreamingQueryAdjust -            FAIL  
 FFlags               ttMetricP1                     -            FAIL        string/ref introuvable
 AirProperties        AirDensity                     0x18         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 AirProperties        GlobalWind                     0x3c         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
-AnimationTrack       Animation                      0xa0         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
+AnimationTrack       Animation                      0x8          REFLECTION  conf=2 cands=2 assoc=False top=0x8[n8,s6,l2], 0x10[n4,s3,l1], 0x18[n4,s3,l1]
 AnimationTrack       Animator                       0x8          REFLECTION  conf=0 cands=1 assoc=False top=0x8[n1,s0,l1]
 AnimationTrack       IsPlaying                      0xa10        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 AnimationTrack       Looped                         0xcd         STALE       fallback ancien dump: aucun store/load dans les candidats
@@ -15763,8 +15763,8 @@ BasePart             Locked                         0x121        STALE       fal
 BasePart             Massless                       0x122        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 BasePart             Primitive                      0x178        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 BasePart             Reflectance                    0xf4         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
-BasePart             Shape                          0x1a0        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
-BasePart             Transparency                   0xb0         REFLECTION  conf=2 cands=2 assoc=False top=0xb0[n2,s2,l0], 0x18[n1,s1,l0], 0xc0[n1,s1,l0]
+BasePart             Shape                          0x1a0        STALE       fallback ancien dump: aucun store/load dans les candidats
+BasePart             Transparency                   0x118        STALE       fallback ancien dump: aucun store/load dans les candidats
 Beam                 Attachment0                    0x148        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 Beam                 Attachment1                    0x158        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 Beam                 Brightness                     0x168        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
@@ -15778,20 +15778,20 @@ Beam                 TextureSpeed                   0x18c        STALE       fal
 Beam                 Width0                         0x190        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 Beam                 Width1                         0x194        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 Beam                 ZOffset                        0x198        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
-BloomEffect          Enabled                        0x98         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
+BloomEffect          Enabled                        0x18         REFLECTION  conf=1 cands=2 assoc=False top=0x18[n1,s1,l0], 0x98[n1,s1,l0], 0x8[n1,s0,l1]
 BloomEffect          Intensity                      0xa0         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
-BloomEffect          Size                           0xa4         STALE       fallback ancien dump: aucun store/load dans les candidats
+BloomEffect          Size                           0xc8         REFLECTION  conf=1 cands=2 assoc=False top=0xc8[n1,s1,l0], 0x8[n1,s0,l1]
 BloomEffect          Threshold                      0xa8         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
-BlurEffect           Enabled                        0x98         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
-BlurEffect           Size                           0xa0         STALE       fallback ancien dump: aucun store/load dans les candidats
-ByteCode             Size                           0x28         STALE       fallback ancien dump: aucun store/load dans les candidats
+BlurEffect           Enabled                        0x18         REFLECTION  conf=1 cands=2 assoc=False top=0x18[n1,s1,l0], 0x98[n1,s1,l0], 0x8[n1,s0,l1]
+BlurEffect           Size                           0xc8         REFLECTION  conf=1 cands=2 assoc=False top=0xc8[n1,s1,l0], 0x8[n1,s0,l1]
+ByteCode             Size                           0xc8         REFLECTION  conf=1 cands=2 assoc=False top=0xc8[n1,s1,l0], 0x8[n1,s0,l1]
 CachedItem           FileMeshData                   0x28         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 Camera               CameraSubject                  0xb0         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 Camera               CameraType                     0x120        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 Camera               FieldOfView                    0x128        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 Camera               ImagePlaneDepth                0x2d4        STALE       fallback ancien dump: string propriete absente
-Camera               Position                       0xe4         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
-Camera               Rotation                       0xc0         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
+Camera               Position                       0x64         REFLECTION  conf=0 cands=3 assoc=False top=0x40[n1,s0,l1]
+Camera               Rotation                       0x40         REFLECTION  conf=0 cands=3 assoc=False top=0x40[n1,s0,l1]
 Camera               Viewport                       0x284        STALE       fallback ancien dump: string propriete absente
 Camera               ViewportSize                   0x2c4        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 CharacterMesh        BaseTextureId                  0xb0         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
@@ -15800,26 +15800,26 @@ CharacterMesh        MeshId                         0xe0         STALE       fal
 CharacterMesh        OverlayTextureId               0x110        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 ClickDetector        MaxActivationDistance          0xd0         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 ClickDetector        MouseIcon                      0xb0         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
-Clothing             Color3                         0x108        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
+Clothing             Color3                         0x108        STALE       fallback ancien dump: aucun store/load dans les candidats
 Clothing             Template                       0xe8         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 ColorCorrectionEffect Brightness                     0xac         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 ColorCorrectionEffect Contrast                       0xb0         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
-ColorCorrectionEffect Enabled                        0x98         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
+ColorCorrectionEffect Enabled                        0x18         REFLECTION  conf=1 cands=2 assoc=False top=0x18[n1,s1,l0], 0x98[n1,s1,l0], 0x8[n1,s0,l1]
 ColorCorrectionEffect TintColor                      0xa0         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
-ColorGradingEffect   Enabled                        0x98         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
+ColorGradingEffect   Enabled                        0x18         REFLECTION  conf=1 cands=2 assoc=False top=0x18[n1,s1,l0], 0x98[n1,s1,l0], 0x8[n1,s0,l1]
 ColorGradingEffect   TonemapperPreset               0xa0         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 DataModel            CreatorId                      0x190        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
-DataModel            GameId                         0x198        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
-DataModel            GameLoaded                     0x5b8        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
+DataModel            GameId                         0x8          REFLECTION  conf=2 cands=9 assoc=False top=0x8[n8,s3,l5], 0x10[n2,s1,l1], 0x28[n3,s0,l3]
+DataModel            GameLoaded                     0x1c0        REFLECTION  conf=1 cands=2 assoc=False top=0x1c0[n2,s0,l2], 0x28[n2,s0,l2], 0x18[n1,s0,l1]
 DataModel            JobId                          0x108        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
-DataModel            PlaceId                        0x1a0        STALE       fallback ancien dump: aucun store/load dans les candidats
-DataModel            PlaceVersion                   0x1bc        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
+DataModel            PlaceId                        0x10         REFLECTION  conf=2 cands=7 assoc=False top=0x10[n3,s3,l0], 0x18[n5,s2,l3], 0x8[n4,s2,l2]
+DataModel            PlaceVersion                   0x1bc        STALE       fallback ancien dump: aucun store/load dans les candidats
 DataModel            ServerIP                       0x5a0        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 DataModel            ToRenderView1                  0x1d8        STALE       fallback ancien dump: string propriete absente
 DataModel            ToRenderView2                  0x8          STALE       fallback ancien dump: string propriete absente
 DataModel            ToRenderView3                  0x28         STALE       fallback ancien dump: string propriete absente
-DataModel            Workspace                      0x168        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
-DepthOfFieldEffect   Enabled                        0x98         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
+DataModel            Workspace                      0x168        STALE       fallback ancien dump: aucun store/load dans les candidats
+DepthOfFieldEffect   Enabled                        0x18         REFLECTION  conf=1 cands=2 assoc=False top=0x18[n1,s1,l0], 0x98[n1,s1,l0], 0x8[n1,s0,l1]
 DepthOfFieldEffect   FarIntensity                   0xa0         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 DepthOfFieldEffect   FocusDistance                  0xa4         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 DepthOfFieldEffect   InFocusRadius                  0xa8         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
@@ -15837,11 +15837,11 @@ DragDetector         ReferenceInstance              0x1b8        STALE       fal
 DragDetector         Responsiveness                 0x288        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 FileMeshData         AABBMax                        0x18c        STALE       fallback ancien dump: string propriete absente
 FileMeshData         AABBMin                        0x180        STALE       fallback ancien dump: string propriete absente
-FileMeshData         Faces                          0x30         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
+FileMeshData         Faces                          0x18         REFLECTION  conf=1 cands=6 assoc=False top=0x18[n4,s0,l4], 0x38[n2,s0,l2], 0x20[n2,s0,l2]
 FileMeshData         FacesEnd                       0x38         STALE       fallback ancien dump: string propriete absente
 FileMeshData         Vertices                       0            STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 FileMeshData         VerticesEnd                    0x8          STALE       fallback ancien dump: string propriete absente
-GuiBase2D            AbsolutePosition               0x28         REFLECTION  conf=0 cands=1 assoc=False top=0x28[n1,s0,l1], 0x10[n1,s0,l1]
+GuiBase2D            AbsolutePosition               0x28         REFLECTION  conf=0 cands=2 assoc=False top=0x28[n1,s0,l1], 0x10[n1,s0,l1]
 GuiBase2D            AbsoluteRotation               0xd0         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 GuiBase2D            AbsoluteSize                   0            STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 GuiObject            BackgroundColor3               0x2d8        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
@@ -15853,12 +15853,12 @@ GuiObject            Position                       0xc          REFLECTION  con
 GuiObject            RichText                       0x7c8        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 GuiObject            Rotation                       0xd0         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 GuiObject            ScreenGui_Enabled              0x40d        STALE       fallback ancien dump: string propriete absente
-GuiObject            Size                           0x2c8        STALE       fallback ancien dump: aucun store/load dans les candidats
+GuiObject            Size                           0xc8         REFLECTION  conf=1 cands=2 assoc=False top=0xc8[n1,s1,l0], 0x8[n1,s0,l1]
 GuiObject            Text                           0xa30        STALE       fallback ancien dump: aucun store/load dans les candidats
 GuiObject            TextColor3                     0xae0        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 GuiObject            Visible                        0x28         REFLECTION  conf=0 cands=1 assoc=False top=0x28[n1,s0,l1], 0x10[n1,s0,l1]
 GuiObject            ZIndex                         0x33c        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
-HandleAdornment      CFrame                         0xa0         REFLECTION  conf=1 cands=3 assoc=False top=0xa0[n2,s0,l2], 0x28[n1,s0,l1], 0x50[n1,s0,l1]
+HandleAdornment      CFrame                         0x40         REFLECTION  conf=0 cands=3 assoc=False top=0x40[n1,s0,l1]
 Humanoid             AutoJumpEnabled                0x1cc        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 Humanoid             AutoRotate                     0x1cd        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 Humanoid             AutomaticScalingEnabled        0x1ce        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
@@ -15872,11 +15872,11 @@ Humanoid             Health                         0x184        STALE       fal
 Humanoid             HealthDisplayDistance          0x17c        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 Humanoid             HealthDisplayType              0x180        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 Humanoid             HipHeight                      0x188        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
-Humanoid             HumanoidRootPart               0x468        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
+Humanoid             HumanoidRootPart               0x1c0        REFLECTION  conf=1 cands=1 assoc=False top=0x1c0[n4,s0,l4], 0x18[n2,s0,l2], 0x1c2[n2,s0,l2]
 Humanoid             HumanoidState                  0x8b0        STALE       fallback ancien dump: string propriete absente
 Humanoid             HumanoidStateID                0x20         STALE       fallback ancien dump: string propriete absente
 Humanoid             IsWalking                      0xa46        STALE       fallback ancien dump: string propriete absente
-Humanoid             Jump                           0x1d4        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
+Humanoid             Jump                           0x8          REFLECTION  conf=3 cands=1 assoc=True top=0x8[n3,s2,l1], 0x10[n3,s2,l1], 0x18[n1,s1,l0]
 Humanoid             JumpHeight                     0x198        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 Humanoid             JumpPower                      0x19c        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 Humanoid             MaxHealth                      0x1a0        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
@@ -15944,11 +15944,11 @@ MaterialColors       Sandstone                      0x21         STALE       fal
 MaterialColors       Slate                          0x9          STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 MaterialColors       Snow                           0x1e         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 MaterialColors       WoodPlanks                     0x15         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
-MemEnforcedLRUCache  Head                           0x28         REFLECTION  conf=0 cands=2 assoc=False top=0x28[n1,s0,l1]
+MemEnforcedLRUCache  Head                           0x40         REFLECTION  conf=0 cands=4 assoc=False top=0x40[n1,s0,l1], 0x28[n1,s0,l1]
 MeshPart             MeshId                         0x2f8        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 MeshPart             MeshSize                       0x210        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 MeshPart             Texture                        0x328        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
-Misc                 Value                          0x18         REFLECTION  conf=2 cands=7 assoc=False top=0x18[n2,s1,l1], 0x58[n2,s0,l2], 0x60[n2,s0,l2]
+Misc                 Value                          0x20         REFLECTION  conf=2 cands=12 assoc=False top=0x20[n8,s4,l4], 0x18[n5,s4,l1], 0x10[n7,s3,l4]
 Model                PrimaryPart                    0x240        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 Model                Scale                          0x12c        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 Offsets              AirDensity                     0x18         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
@@ -15981,22 +15981,22 @@ Player               Mouse                          0x11f0       STALE       fal
 Player               NameDisplayDistance            0x3b0        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 Player               Team                           0x2e0        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 Player               TeamColor                      0x3b8        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
-Player               UserId                         0xb8         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
+Player               UserId                         0x8          REFLECTION  conf=2 cands=6 assoc=False top=0x8[n5,s3,l2], 0x30[n2,s2,l0], 0x10[n2,s2,l0]
 PlayerMouse          Icon                           0xb0         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
-PlayerMouse          Workspace                      0x138        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
+PlayerMouse          Workspace                      0x138        STALE       fallback ancien dump: aucun store/load dans les candidats
 Primitive            AssemblyAngularVelocity        0xec         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 Primitive            AssemblyLinearVelocity         0xe0         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
-Primitive            Material                       0x24e        STALE       fallback ancien dump: aucun store/load dans les candidats
-Primitive            Owner                          0x218        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
+Primitive            Material                       0x8          REFLECTION  conf=0 cands=2 assoc=False top=0x8[n1,s0,l1]
+Primitive            Owner                          0x218        STALE       fallback ancien dump: aucun store/load dans les candidats
 Primitive            Position                       0xc          REFLECTION  conf=0 cands=13 assoc=False top=0xc[n1,s0,l1]
 Primitive            Rotation                       0xb0         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
-Primitive            Size                           0x1c4        STALE       fallback ancien dump: aucun store/load dans les candidats
+Primitive            Size                           0xc8         REFLECTION  conf=1 cands=2 assoc=False top=0xc8[n1,s1,l0], 0x8[n1,s0,l1]
 PrimitiveFlags       Anchored                       0x2          STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 PrimitiveFlags       CanCollide                     0x8          STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 PrimitiveFlags       CanQuery                       0x20         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 PrimitiveFlags       CanTouch                       0x10         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 ProximityPrompt      ActionText                     0x98         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
-ProximityPrompt      Enabled                        0x11e        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
+ProximityPrompt      Enabled                        0x18         REFLECTION  conf=1 cands=2 assoc=False top=0x18[n1,s1,l0], 0x98[n1,s1,l0], 0x8[n1,s0,l1]
 ProximityPrompt      GamepadKeyCode                 0x104        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 ProximityPrompt      HoldDuration                   0x108        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 ProximityPrompt      KeyCode                        0x10c        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
@@ -16007,7 +16007,7 @@ ScriptContext        LuaState                       0x200        STALE       fal
 ScriptContext        LuaStateAlt                    0x208        STALE       fallback ancien dump: string propriete absente
 ScriptContext        VTable                         0x71b0fe8    STALE       fallback ancien dump: string propriete absente
 ScriptContext        VTableSub                      0x71b12c8    STALE       fallback ancien dump: string propriete absente
-Seat                 Occupant                       0x200        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
+Seat                 Occupant                       0x98         REFLECTION  conf=2 cands=2 assoc=False top=0x98[n2,s2,l0], 0xa8[n2,s2,l0], 0xc8[n2,s2,l0]
 Sky                  MoonAngularSize                0x22c        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 Sky                  MoonTextureId                  0xb0         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 Sky                  SkyboxBk                       0xe0         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
@@ -16029,14 +16029,14 @@ Sound                SoundGroup                     0xd0         STALE       fal
 Sound                SoundId                        0xb0         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 Sound                Volume                         0x120        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 SpawnLocation        AllowTeamChangeOnTouch         0x3d         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
-SpawnLocation        Enabled                        0x1d9        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
+SpawnLocation        Enabled                        0x18         REFLECTION  conf=1 cands=2 assoc=False top=0x18[n1,s1,l0], 0x98[n1,s1,l0], 0x8[n1,s0,l1]
 SpawnLocation        ForcefieldDuration             0x1d0        STALE       fallback ancien dump: string propriete absente
 SpawnLocation        Neutral                        0x1da        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 SpawnLocation        TeamColor                      0x1d4        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 SpecialMesh          MeshId                         0xe0         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 SpecialMesh          Scale                          0xac         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
-StatsItem            Value                          0x18         REFLECTION  conf=2 cands=7 assoc=False top=0x18[n2,s1,l1], 0x58[n2,s0,l2], 0x60[n2,s0,l2]
-SunRaysEffect        Enabled                        0x98         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
+StatsItem            Value                          0x20         REFLECTION  conf=2 cands=12 assoc=False top=0x20[n8,s4,l4], 0x18[n5,s4,l1], 0x10[n7,s3,l4]
+SunRaysEffect        Enabled                        0x18         REFLECTION  conf=1 cands=2 assoc=False top=0x18[n1,s1,l0], 0x98[n1,s1,l0], 0x8[n1,s0,l1]
 SunRaysEffect        Intensity                      0xa0         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 SunRaysEffect        Spread                         0xa4         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 SurfaceAppearance    AlphaMode                      0x1d8        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
@@ -16049,7 +16049,7 @@ SurfaceAppearance    MetalnessMap                   0x110        STALE       fal
 SurfaceAppearance    NormalMap                      0x140        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 SurfaceAppearance    RoughnessMap                   0x170        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 TaskScheduler        MaxFPS                         0xb0         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
-Team                 BrickColor                     0xa0         STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
+Team                 BrickColor                     0x20         REFLECTION  conf=1 cands=5 assoc=False top=0x20[n2,s0,l2], 0x38[n2,s0,l2], 0x30[n1,s0,l1]
 Terrain              GrassLength                    0x1d8        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 Terrain              WaterColor                     0x1c8        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 Terrain              WaterReflectance               0x1e0        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
@@ -16059,7 +16059,7 @@ Terrain              WaterWaveSpeed                 0x1ec        STALE       fal
 Textures             Decal_Texture                  0x1c8        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 Textures             Texture_Texture                0x1c8        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 Tool                 CanBeDropped                   0x4a0        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
-Tool                 Enabled                        0x4a1        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
+Tool                 Enabled                        0x18         REFLECTION  conf=1 cands=2 assoc=False top=0x18[n1,s1,l0], 0x98[n1,s1,l0], 0x8[n1,s0,l1]
 Tool                 Grip                           0x494        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 Tool                 ManualActivationOnly           0x4a2        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 Tool                 RequiresHandle                 0x4a3        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
@@ -16085,8 +16085,9 @@ Workspace            ReadOnlyGravity                0x9c8        STALE       fal
 World                AirProperties                  0x230        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 World                FallenPartsDestroyHeight       0x20c        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
 World                Gravity                        0x218        STALE       fallback ancien dump: aucune fonction candidate (getter/setter)
-World                Primitives                     0x10         REFLECTION  conf=2 cands=2 assoc=True top=0x10[n1,s1,l0], 0x818[n1,s0,l1], 0x810[n1,s0,l1]
+World                Primitives                     0x10         REFLECTION  conf=3 cands=2 assoc=True top=0x10[n2,s1,l1], 0x18[n1,s1,l0], 0x20[n1,s1,l0]
 World                worldStepsPerSec               0x868        STALE       fallback ancien dump: string propriete absente
+AnimationTrack       Animation/Animator             0x8          WARN        collision possible (meme offset)
 ByteCode             Pointer                        0x18         STALE       fallback ancien dump (recette manquante)
 DataModel            PrimitiveCount                 0x430        STALE       fallback ancien dump (recette manquante)
 DataModel            ScriptContext                  0x440        STALE       fallback ancien dump (recette manquante)
@@ -16146,4 +16147,4 @@ VisualEngine         FakeDataModel                  0xaf0        STALE       fal
 VisualEngine         RenderView                     0xc50        STALE       fallback ancien dump (recette manquante)
 Workspace            World                          0x3f8        STALE       fallback ancien dump (recette manquante)
 
-Total: FAIL=15736, REFLECTION=13, STALE=391, STATIC=3
+Total: FAIL=15736, REFLECTION=39, STALE=365, STATIC=3, WARN=1

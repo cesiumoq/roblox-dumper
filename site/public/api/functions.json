@@ -1,15 +1,22 @@
 {
  "functions": {
-  "ClientSend": "0x3FF1330",
-  "ConvertItemEnumToString": "0x4A838B0",
-  "DrawCubeCall": "0x3CCF420",
-  "DrawSkyEnv": "0x3CCF420",
-  "DrawSkyPixel": "0x3CCF420",
-  "DrawStars": "0x3CCF420",
-  "DrawSun": "0x3CCF420",
-  "FireTouchInterest": "0xA028F0",
-  "GetConnectionErrorName": "0x5550180",
-  "PrintIdentity": "0x206C4A0",
-  "TaskWait": "0x2075060"
+  "ClientSend": "0x4189E70",
+  "ConvertItemEnumToString": "0x4CEAA40",
+  "CubeTextures": "0x3E53340",
+  "DrawCubeCall": "0x3E56E10",
+  "DrawSkyEnv": "0x3E56E10",
+  "DrawSkyPixel": "0x3E56E10",
+  "DrawStars": "0x3E56E10",
+  "DrawSun": "0x3E56E10",
+  "FireAllClients": "0x3AC3FA0",
+  "FireClient": "0x3AC3D80",
+  "FireServer": "0x3AC3BF0",
+  "FireTouchInterest": "0xA44F40",
+  "InvokeClient": "0x3B8ECD0",
+  "InvokeServer": "0x3B8E9D0",
+  "PrintIdentity": "0x2134930",
+  "ReportNetworkError": "0x4D97570",
+  "SkyThread": "0x3E535E0",
+  "TaskWait": "0x213D4F0"
  }
 }

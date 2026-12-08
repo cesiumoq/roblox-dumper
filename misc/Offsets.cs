@@ -1,10 +1,10 @@
-// Genere par SWC Dumper (offline) - 2026-12-02 17:10
+// Genere par SWC Dumper (offline) - 2026-12-08 22:03
 using System;
 namespace Offsets
 {
     public static class Info
     {
-        public const string ClientVersion = "version-a6be0dc9d0dd480e";
+        public const string ClientVersion = "version-70bb79661b974de9";
     }
     public static class AirProperties
     {
@@ -13,7 +13,7 @@ namespace Offsets
     }
     public static class AnimationTrack
     {
-        public const long Animation = 0xa0; /* STALE (fallback ancien dump) */
+        public const long Animation = 0x8;
         public const long Animator = 0x8;
         public const long IsPlaying = 0xa10; /* STALE (fallback ancien dump) */
         public const long Looped = 0xcd; /* STALE (fallback ancien dump) */
@@ -46,7 +46,7 @@ namespace Offsets
         public const long Primitive = 0x178; /* STALE (fallback ancien dump) */
         public const long Reflectance = 0xf4; /* STALE (fallback ancien dump) */
         public const long Shape = 0x1a0; /* STALE (fallback ancien dump) */
-        public const long Transparency = 0xb0;
+        public const long Transparency = 0x118; /* STALE (fallback ancien dump) */
     }
     public static class Beam
     {
@@ -66,20 +66,20 @@ namespace Offsets
     }
     public static class BloomEffect
     {
-        public const long Enabled = 0x98; /* STALE (fallback ancien dump) */
+        public const long Enabled = 0x18;
         public const long Intensity = 0xa0; /* STALE (fallback ancien dump) */
-        public const long Size = 0xa4; /* STALE (fallback ancien dump) */
+        public const long Size = 0xc8;
         public const long Threshold = 0xa8; /* STALE (fallback ancien dump) */
     }
     public static class BlurEffect
     {
-        public const long Enabled = 0x98; /* STALE (fallback ancien dump) */
-        public const long Size = 0xa0; /* STALE (fallback ancien dump) */
+        public const long Enabled = 0x18;
+        public const long Size = 0xc8;
     }
     public static class ByteCode
     {
         public const long Pointer = 0x18; /* STALE (fallback ancien dump) */
-        public const long Size = 0x28; /* STALE (fallback ancien dump) */
+        public const long Size = 0xc8;
     }
     public static class CachedItem
     {
@@ -91,8 +91,8 @@ namespace Offsets
         public const long CameraType = 0x120; /* STALE (fallback ancien dump) */
         public const long FieldOfView = 0x128; /* STALE (fallback ancien dump) */
         public const long ImagePlaneDepth = 0x2d4; /* STALE (fallback ancien dump) */
-        public const long Position = 0xe4; /* STALE (fallback ancien dump) */
-        public const long Rotation = 0xc0; /* STALE (fallback ancien dump) */
+        public const long Position = 0x64;
+        public const long Rotation = 0x40;
         public const long Viewport = 0x284; /* STALE (fallback ancien dump) */
         public const long ViewportSize = 0x2c4; /* STALE (fallback ancien dump) */
     }
@@ -117,21 +117,21 @@ namespace Offsets
     {
         public const long Brightness = 0xac; /* STALE (fallback ancien dump) */
         public const long Contrast = 0xb0; /* STALE (fallback ancien dump) */
-        public const long Enabled = 0x98; /* STALE (fallback ancien dump) */
+        public const long Enabled = 0x18;
         public const long TintColor = 0xa0; /* STALE (fallback ancien dump) */
     }
     public static class ColorGradingEffect
     {
-        public const long Enabled = 0x98; /* STALE (fallback ancien dump) */
+        public const long Enabled = 0x18;
         public const long TonemapperPreset = 0xa0; /* STALE (fallback ancien dump) */
     }
     public static class DataModel
     {
         public const long CreatorId = 0x190; /* STALE (fallback ancien dump) */
-        public const long GameId = 0x198; /* STALE (fallback ancien dump) */
-        public const long GameLoaded = 0x5b8; /* STALE (fallback ancien dump) */
+        public const long GameId = 0x8;
+        public const long GameLoaded = 0x1c0;
         public const long JobId = 0x108; /* STALE (fallback ancien dump) */
-        public const long PlaceId = 0x1a0; /* STALE (fallback ancien dump) */
+        public const long PlaceId = 0x10;
         public const long PlaceVersion = 0x1bc; /* STALE (fallback ancien dump) */
         public const long PrimitiveCount = 0x430; /* STALE (fallback ancien dump) */
         public const long ScriptContext = 0x440; /* STALE (fallback ancien dump) */
@@ -143,7 +143,7 @@ namespace Offsets
     }
     public static class DepthOfFieldEffect
     {
-        public const long Enabled = 0x98; /* STALE (fallback ancien dump) */
+        public const long Enabled = 0x18;
         public const long FarIntensity = 0xa0; /* STALE (fallback ancien dump) */
         public const long FocusDistance = 0xa4; /* STALE (fallback ancien dump) */
         public const long InFocusRadius = 0xa8; /* STALE (fallback ancien dump) */
@@ -165,14 +165,14 @@ namespace Offsets
     }
     public static class FakeDataModel
     {
-        public const long Pointer = 0x85af4b8;
+        public const long Pointer = 0x88b5a68;
         public const long RealDataModel = 0x1f8; /* STALE (fallback ancien dump) */
     }
     public static class FileMeshData
     {
         public const long AABBMax = 0x18c; /* STALE (fallback ancien dump) */
         public const long AABBMin = 0x180; /* STALE (fallback ancien dump) */
-        public const long Faces = 0x30; /* STALE (fallback ancien dump) */
+        public const long Faces = 0x18;
         public const long FacesEnd = 0x38; /* STALE (fallback ancien dump) */
         public const long Vertices = 0x0; /* STALE (fallback ancien dump) */
         public const long VerticesEnd = 0x8; /* STALE (fallback ancien dump) */
@@ -194,7 +194,7 @@ namespace Offsets
         public const long RichText = 0x7c8; /* STALE (fallback ancien dump) */
         public const long Rotation = 0xd0; /* STALE (fallback ancien dump) */
         public const long ScreenGui_Enabled = 0x40d; /* STALE (fallback ancien dump) */
-        public const long Size = 0x2c8; /* STALE (fallback ancien dump) */
+        public const long Size = 0xc8;
         public const long Text = 0xa30; /* STALE (fallback ancien dump) */
         public const long TextColor3 = 0xae0; /* STALE (fallback ancien dump) */
         public const long Visible = 0x28;
@@ -202,7 +202,7 @@ namespace Offsets
     }
     public static class HandleAdornment
     {
-        public const long CFrame = 0xa0;
+        public const long CFrame = 0x40;
     }
     public static class Humanoid
     {
@@ -219,11 +219,11 @@ namespace Offsets
         public const long HealthDisplayDistance = 0x17c; /* STALE (fallback ancien dump) */
         public const long HealthDisplayType = 0x180; /* STALE (fallback ancien dump) */
         public const long HipHeight = 0x188; /* STALE (fallback ancien dump) */
-        public const long HumanoidRootPart = 0x468; /* STALE (fallback ancien dump) */
+        public const long HumanoidRootPart = 0x1c0;
         public const long HumanoidState = 0x8b0; /* STALE (fallback ancien dump) */
         public const long HumanoidStateID = 0x20; /* STALE (fallback ancien dump) */
         public const long IsWalking = 0xa46; /* STALE (fallback ancien dump) */
-        public const long Jump = 0x1d4; /* STALE (fallback ancien dump) */
+        public const long Jump = 0x8;
         public const long JumpHeight = 0x198; /* STALE (fallback ancien dump) */
         public const long JumpPower = 0x19c; /* STALE (fallback ancien dump) */
         public const long MaxHealth = 0x1a0; /* STALE (fallback ancien dump) */
@@ -333,7 +333,7 @@ namespace Offsets
     }
     public static class MemEnforcedLRUCache
     {
-        public const long Head = 0x28;
+        public const long Head = 0x40;
     }
     public static class MeshContentProvider
     {
@@ -350,7 +350,7 @@ namespace Offsets
         public const long Adornee = 0xd8; /* STALE (fallback ancien dump) */
         public const long AnimationId = 0xa8; /* STALE (fallback ancien dump) */
         public const long StringLength = 0x10; /* STALE (fallback ancien dump) */
-        public const long Value = 0x18;
+        public const long Value = 0x20;
     }
     public static class Model
     {
@@ -409,7 +409,7 @@ namespace Offsets
         public const long NameDisplayDistance = 0x3b0; /* STALE (fallback ancien dump) */
         public const long Team = 0x2e0; /* STALE (fallback ancien dump) */
         public const long TeamColor = 0x3b8; /* STALE (fallback ancien dump) */
-        public const long UserId = 0xb8; /* STALE (fallback ancien dump) */
+        public const long UserId = 0x8;
     }
     public static class PlayerConfigurer
     {
@@ -425,11 +425,11 @@ namespace Offsets
         public const long AssemblyAngularVelocity = 0xec; /* STALE (fallback ancien dump) */
         public const long AssemblyLinearVelocity = 0xe0; /* STALE (fallback ancien dump) */
         public const long Flags = 0x1be; /* STALE (fallback ancien dump) */
-        public const long Material = 0x24e; /* STALE (fallback ancien dump) */
+        public const long Material = 0x8;
         public const long Owner = 0x218; /* STALE (fallback ancien dump) */
         public const long Position = 0xc;
         public const long Rotation = 0xb0; /* STALE (fallback ancien dump) */
-        public const long Size = 0x1c4; /* STALE (fallback ancien dump) */
+        public const long Size = 0xc8;
         public const long Validate = 0x6; /* STALE (fallback ancien dump) */
     }
     public static class PrimitiveFlags
@@ -442,7 +442,7 @@ namespace Offsets
     public static class ProximityPrompt
     {
         public const long ActionText = 0x98; /* STALE (fallback ancien dump) */
-        public const long Enabled = 0x11e; /* STALE (fallback ancien dump) */
+        public const long Enabled = 0x18;
         public const long GamepadKeyCode = 0x104; /* STALE (fallback ancien dump) */
         public const long HoldDuration = 0x108; /* STALE (fallback ancien dump) */
         public const long KeyCode = 0x10c; /* STALE (fallback ancien dump) */
@@ -484,7 +484,7 @@ namespace Offsets
     }
     public static class Seat
     {
-        public const long Occupant = 0x200; /* STALE (fallback ancien dump) */
+        public const long Occupant = 0x98;
     }
     public static class Sky
     {
@@ -515,7 +515,7 @@ namespace Offsets
     public static class SpawnLocation
     {
         public const long AllowTeamChangeOnTouch = 0x3d; /* STALE (fallback ancien dump) */
-        public const long Enabled = 0x1d9; /* STALE (fallback ancien dump) */
+        public const long Enabled = 0x18;
         public const long ForcefieldDuration = 0x1d0; /* STALE (fallback ancien dump) */
         public const long Neutral = 0x1da; /* STALE (fallback ancien dump) */
         public const long TeamColor = 0x1d4; /* STALE (fallback ancien dump) */
@@ -527,11 +527,11 @@ namespace Offsets
     }
     public static class StatsItem
     {
-        public const long Value = 0x18;
+        public const long Value = 0x20;
     }
     public static class SunRaysEffect
     {
-        public const long Enabled = 0x98; /* STALE (fallback ancien dump) */
+        public const long Enabled = 0x18;
         public const long Intensity = 0xa0; /* STALE (fallback ancien dump) */
         public const long Spread = 0xa4; /* STALE (fallback ancien dump) */
     }
@@ -553,11 +553,11 @@ namespace Offsets
         public const long JobName = 0x18; /* STALE (fallback ancien dump) */
         public const long JobStart = 0xc8; /* STALE (fallback ancien dump) */
         public const long MaxFPS = 0xb0; /* STALE (fallback ancien dump) */
-        public const long Pointer = 0x831e430;
+        public const long Pointer = 0x8603598;
     }
     public static class Team
     {
-        public const long BrickColor = 0xa0; /* STALE (fallback ancien dump) */
+        public const long BrickColor = 0x20;
     }
     public static class Terrain
     {
@@ -577,7 +577,7 @@ namespace Offsets
     public static class Tool
     {
         public const long CanBeDropped = 0x4a0; /* STALE (fallback ancien dump) */
-        public const long Enabled = 0x4a1; /* STALE (fallback ancien dump) */
+        public const long Enabled = 0x18;
         public const long Grip = 0x494; /* STALE (fallback ancien dump) */
         public const long ManualActivationOnly = 0x4a2; /* STALE (fallback ancien dump) */
         public const long RequiresHandle = 0x4a3; /* STALE (fallback ancien dump) */
@@ -604,7 +604,7 @@ namespace Offsets
     {
         public const long Dimensions = 0xb10; /* STALE (fallback ancien dump) */
         public const long FakeDataModel = 0xaf0; /* STALE (fallback ancien dump) */
-        public const long Pointer = 0x85af4b8;
+        public const long Pointer = 0x88b5a68;
         public const long RenderView = 0xc50; /* STALE (fallback ancien dump) */
         public const long ViewMatrix = 0x1b0; /* STALE (fallback ancien dump) */
     }

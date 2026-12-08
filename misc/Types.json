@@ -1,10 +1,80 @@
 {
- "version": "version-a6be0dc9d0dd480e",
- "time": "2026-12-02 17:11:02",
+ "version": "version-70bb79661b974de9",
+ "time": "2026-12-08 22:04:24",
  "types": {
-  "AirProperties": {
-   "AirDensity": "uintptr_t",
-   "GlobalWind": "uintptr_t"
+  "Task": {
+   "TaskWait": "uintptr_t"
+  },
+  "Instance": {
+   "ChildrenEnd": "uintptr_t",
+   "ChildrenStart": "uintptr_t",
+   "ClassBase": "uintptr_t",
+   "ClassDescriptor": "uintptr_t",
+   "ClassName": "uintptr_t",
+   "FireTouchInterest": "uintptr_t",
+   "Name": "uintptr_t",
+   "NameContainer": "uintptr_t",
+   "Parent": "uintptr_t",
+   "This": "uintptr_t"
+  },
+  "ScriptContext": {
+   "LuaState": "uintptr_t",
+   "LuaStateAlt": "uintptr_t",
+   "RequireBypass": "uintptr_t",
+   "VTable": "uintptr_t",
+   "VTableSub": "uintptr_t",
+   "VTableSubSlot": "uintptr_t"
+  },
+  "Raycast": {
+   "FastClusterEntity": "uintptr_t"
+  },
+  "RbxTransport": {
+   "ClientSend": "uintptr_t",
+   "FailureFallbackToRbxTransport": "uintptr_t",
+   "RbxTransportConnection": "uintptr_t",
+   "RtcAppConnection": "uintptr_t"
+  },
+  "RemoteEvent": {
+   "FireAllClients": "uintptr_t",
+   "FireClient": "uintptr_t",
+   "FireServer": "uintptr_t",
+   "InvokeClient": "uintptr_t",
+   "InvokeServer": "uintptr_t"
+  },
+  "Sky": {
+   "CubeTextures": "uintptr_t",
+   "DrawCubeCall": "uintptr_t",
+   "DrawSkyEnv": "uintptr_t",
+   "DrawSkyPixel": "uintptr_t",
+   "DrawStars": "uintptr_t",
+   "DrawSun": "uintptr_t",
+   "MoonAngularSize": "uintptr_t",
+   "MoonTextureId": "uintptr_t",
+   "SkyThread": "uintptr_t",
+   "SkyboxBk": "uintptr_t",
+   "SkyboxDn": "uintptr_t",
+   "SkyboxFt": "uintptr_t",
+   "SkyboxLf": "uintptr_t",
+   "SkyboxOrientation": "uintptr_t",
+   "SkyboxRt": "uintptr_t",
+   "SkyboxUp": "uintptr_t",
+   "StarCount": "uintptr_t",
+   "SunAngularSize": "uintptr_t",
+   "SunTextureId": "uintptr_t"
+  },
+  "RakNet": {
+   "ConvertItemEnumToString": "uintptr_t",
+   "RakPeer": "uintptr_t",
+   "ReportNetworkError": "uintptr_t"
+  },
+  "Misc": {
+   "Adornee": "uintptr_t",
+   "AnimationId": "uintptr_t",
+   "PrintIdentity": "uintptr_t",
+   "RbxTransportConnection": "uintptr_t",
+   "StringLength": "uintptr_t",
+   "UnregisteredValueGetSet": "uintptr_t",
+   "Value": "uintptr_t"
   },
   "AnimationTrack": {
    "Animation": "uintptr_t",
@@ -143,6 +213,9 @@
    "Pointer": "uintptr_t",
    "RealDataModel": "uintptr_t"
   },
+  "Functions": {
+   "PrintIdentity": "uintptr_t"
+  },
   "FileMeshData": {
    "AABBMax": "uintptr_t",
    "AABBMin": "uintptr_t",
@@ -171,9 +244,6 @@
    "TextColor3": "uintptr_t",
    "Visible": "uintptr_t",
    "ZIndex": "uintptr_t"
-  },
-  "HandleAdornment": {
-   "CFrame": "uintptr_t"
   },
   "Humanoid": {
    "AutoJumpEnabled": "uintptr_t",
@@ -214,22 +284,6 @@
    "WalkTimer": "uintptr_t",
    "Walkspeed": "uintptr_t",
    "WalkspeedCheck": "uintptr_t"
-  },
-  "Instance": {
-   "ChildrenEnd": "uintptr_t",
-   "ChildrenStart": "uintptr_t",
-   "ClassBase": "uintptr_t",
-   "ClassDescriptor": "uintptr_t",
-   "ClassName": "uintptr_t",
-   "FireTouchInterest": "uintptr_t",
-   "Name": "uintptr_t",
-   "NameContainer": "uintptr_t",
-   "Parent": "uintptr_t",
-   "This": "uintptr_t"
-  },
-  "JointInstance": {
-   "Part0": "uintptr_t",
-   "Part1": "uintptr_t"
   },
   "LRUHolder": {
    "MemEnforcedLRUCache": "uintptr_t"
@@ -299,17 +353,7 @@
   },
   "MeshPart": {
    "MeshId": "uintptr_t",
-   "MeshSize": "uintptr_t",
    "Texture": "uintptr_t"
-  },
-  "Misc": {
-   "Adornee": "uintptr_t",
-   "AnimationId": "uintptr_t",
-   "PrintIdentity": "uintptr_t",
-   "RbxTransportConnection": "uintptr_t",
-   "StringLength": "uintptr_t",
-   "UnregisteredValueGetSet": "uintptr_t",
-   "Value": "uintptr_t"
   },
   "Model": {
    "PrimaryPart": "uintptr_t",
@@ -326,6 +370,10 @@
    "InputObject2": "uintptr_t",
    "MousePosition": "uintptr_t",
    "SensitivityPointer": "uintptr_t"
+  },
+  "Offsets": {
+   "AirDensity": "uintptr_t",
+   "GlobalWind": "uintptr_t"
   },
   "ParticleEmitter": {
    "Acceleration": "uintptr_t",
@@ -414,35 +462,8 @@
    "GUID": "uintptr_t",
    "Hash": "uintptr_t"
   },
-  "ScriptContext": {
-   "LuaState": "uintptr_t",
-   "LuaStateAlt": "uintptr_t",
-   "RequireBypass": "uintptr_t",
-   "VTable": "uintptr_t",
-   "VTableSub": "uintptr_t",
-   "VTableSubSlot": "uintptr_t"
-  },
   "Seat": {
    "Occupant": "uintptr_t"
-  },
-  "Sky": {
-   "DrawCubeCall": "uintptr_t",
-   "DrawSkyEnv": "uintptr_t",
-   "DrawSkyPixel": "uintptr_t",
-   "DrawStars": "uintptr_t",
-   "DrawSun": "uintptr_t",
-   "MoonAngularSize": "uintptr_t",
-   "MoonTextureId": "uintptr_t",
-   "SkyboxBk": "uintptr_t",
-   "SkyboxDn": "uintptr_t",
-   "SkyboxFt": "uintptr_t",
-   "SkyboxLf": "uintptr_t",
-   "SkyboxOrientation": "uintptr_t",
-   "SkyboxRt": "uintptr_t",
-   "SkyboxUp": "uintptr_t",
-   "StarCount": "uintptr_t",
-   "SunAngularSize": "uintptr_t",
-   "SunTextureId": "uintptr_t"
   },
   "Sound": {
    "IsPlaying": "uintptr_t",
@@ -536,6 +557,10 @@
    "RenderView": "uintptr_t",
    "ViewMatrix": "uintptr_t"
   },
+  "Weld": {
+   "Part0": "uintptr_t",
+   "Part1": "uintptr_t"
+  },
   "WeldConstraint": {
    "Part0": "uintptr_t",
    "Part1": "uintptr_t"
@@ -556,33 +581,6 @@
    "Gravity": "uintptr_t",
    "Primitives": "uintptr_t",
    "worldStepsPerSec": "uintptr_t"
-  },
-  "Task": {
-   "TaskWait": "uintptr_t"
-  },
-  "Raycast": {
-   "FastClusterEntity": "uintptr_t"
-  },
-  "RbxTransport": {
-   "ClientSend": "uintptr_t",
-   "GetConnectionErrorName": "uintptr_t",
-   "RbxTransportConnection": "uintptr_t",
-   "RtcAppConnection": "uintptr_t"
-  },
-  "RakNet": {
-   "ConvertItemEnumToString": "uintptr_t",
-   "RakPeer": "uintptr_t"
-  },
-  "Functions": {
-   "PrintIdentity": "uintptr_t"
-  },
-  "Offsets": {
-   "AirDensity": "uintptr_t",
-   "GlobalWind": "uintptr_t"
-  },
-  "Weld": {
-   "Part0": "uintptr_t",
-   "Part1": "uintptr_t"
   }
  }
 }
