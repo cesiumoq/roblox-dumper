@@ -1,10 +1,10 @@
 {
- "version": "version-70bb79661b974de9",
- "time": "2026-12-08 22:04:24",
- "total": 424,
+ "version": "version-c1f9d027352b4852",
+ "time": "2026-12-19 20:13:33",
+ "total": 419,
  "classes": {
   "Task": {
-   "TaskWait": "0x213D4F0"
+   "TaskWait": "0x21ACB90"
   },
   "Instance": {
    "ChildrenEnd": "0x8",
@@ -12,7 +12,7 @@
    "ClassBase": "0x1B0",
    "ClassDescriptor": "0x18",
    "ClassName": "0x8",
-   "FireTouchInterest": "0xA44F40",
+   "FireTouchInterest": "0xB1A8D0",
    "Name": "0x0",
    "NameContainer": "0x68",
    "Parent": "0x60",
@@ -22,36 +22,32 @@
    "LuaState": "0x200",
    "LuaStateAlt": "0x208",
    "RequireBypass": "0x0",
-   "VTable": "0x742C360",
+   "VTable": "0x7566088",
    "VTableSub": "0x726A228",
    "VTableSubSlot": "0x98"
   },
   "Raycast": {
-   "FastClusterEntity": "0x74B61E0"
+   "FastClusterEntity": "0x76184C0"
   },
   "RbxTransport": {
-   "ClientSend": "0x4189E70",
-   "FailureFallbackToRbxTransport": "0x6A1C015",
-   "RbxTransportConnection": "0x74B6E80",
-   "RtcAppConnection": "0x743A6F0"
+   "ClientSend": "0x45EB960",
+   "RbxTransportConnection": "0x76191C0",
+   "RtcAppConnection": "0x7574760"
   },
   "RemoteEvent": {
-   "FireAllClients": "0x3AC3FA0",
-   "FireClient": "0x3AC3D80",
-   "FireServer": "0x3AC3BF0",
-   "InvokeClient": "0x3B8ECD0",
-   "InvokeServer": "0x3B8E9D0"
+   "FireAllClients": "0x3FE3390",
+   "FireClient": "0x3FE3170",
+   "FireServer": "0x3FE2FE0"
   },
   "Sky": {
-   "CubeTextures": "0x3E53340",
-   "DrawCubeCall": "0x3E56E10",
-   "DrawSkyEnv": "0x3E56E10",
-   "DrawSkyPixel": "0x3E56E10",
-   "DrawStars": "0x3E56E10",
-   "DrawSun": "0x3E56E10",
+   "CubeTextures": "0x4300840",
+   "DrawCubeCall": "0x4304310",
+   "DrawSkyEnv": "0x4304310",
+   "DrawSkyPixel": "0x4304310",
+   "DrawStars": "0x4304310",
+   "DrawSun": "0x4304310",
    "MoonAngularSize": "0x22C",
    "MoonTextureId": "0xB0",
-   "SkyThread": "0x3E535E0",
    "SkyboxBk": "0xE0",
    "SkyboxDn": "0x110",
    "SkyboxFt": "0x140",
@@ -64,17 +60,16 @@
    "SunTextureId": "0x200"
   },
   "RakNet": {
-   "ConvertItemEnumToString": "0x4CEAA40",
-   "RakPeer": "0x744FDF0",
-   "ReportNetworkError": "0x4D97570"
+   "ConvertItemEnumToString": "0x4DB12C0",
+   "RakPeer": "0x75B0990"
   },
   "Misc": {
    "Adornee": "0xD8",
    "AnimationId": "0xA8",
-   "PrintIdentity": "0x2134930",
-   "RbxTransportConnection": "0x74B6E80",
+   "PrintIdentity": "0x21A3F80",
+   "RbxTransportConnection": "0x76191C0",
    "StringLength": "0x10",
-   "UnregisteredValueGetSet": "0x753F150",
+   "UnregisteredValueGetSet": "0x7679EF8",
    "Value": "0xA0"
   },
   "AnimationTrack": {

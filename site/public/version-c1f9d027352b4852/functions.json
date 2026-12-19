@@ -1,0 +1,18 @@
+{
+ "functions": {
+  "ClientSend": "0x45EB960",
+  "ConvertItemEnumToString": "0x4DB12C0",
+  "CubeTextures": "0x4300840",
+  "DrawCubeCall": "0x4304310",
+  "DrawSkyEnv": "0x4304310",
+  "DrawSkyPixel": "0x4304310",
+  "DrawStars": "0x4304310",
+  "DrawSun": "0x4304310",
+  "FireAllClients": "0x3FE3390",
+  "FireClient": "0x3FE3170",
+  "FireServer": "0x3FE2FE0",
+  "FireTouchInterest": "0xB1A8D0",
+  "PrintIdentity": "0x21A3F80",
+  "TaskWait": "0x21ACB90"
+ }
+}

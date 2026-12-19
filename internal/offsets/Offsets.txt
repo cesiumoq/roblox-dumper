@@ -2,11 +2,11 @@
 
 /*                  https://roblox-dump.vercel.app
 
-/*  Total Offsets   :  424
+/*  Total Offsets   :  419
 
-/*  Dumped At       : 21:04 08/12/2026 (GMT)
+/*  Dumped At       : 19:13 19/12/2026 (GMT)
 
-/*  Dumped In       : 138,7s
+/*  Dumped In       : 47,5s
 
 */
 AnimationTrack.Animation = 0xA0
@@ -173,7 +173,7 @@ Instance.ChildrenStart = 0x70
 Instance.ClassBase = 0x1B0
 Instance.ClassDescriptor = 0x18
 Instance.ClassName = 0x8
-Instance.FireTouchInterest = 0xA44F40
+Instance.FireTouchInterest = 0xB1A8D0
 Instance.Name = 0x0
 Instance.NameContainer = 0x68
 Instance.Parent = 0x60
@@ -234,10 +234,10 @@ MeshPart.MeshId = 0x2F8
 MeshPart.Texture = 0x328
 Misc.Adornee = 0xD8
 Misc.AnimationId = 0xA8
-Misc.PrintIdentity = 0x2134930
-Misc.RbxTransportConnection = 0x74B6E80
+Misc.PrintIdentity = 0x21A3F80
+Misc.RbxTransportConnection = 0x76191C0
 Misc.StringLength = 0x10
-Misc.UnregisteredValueGetSet = 0x753F150
+Misc.UnregisteredValueGetSet = 0x7679EF8
 Misc.Value = 0xA0
 Model.PrimaryPart = 0x240
 Model.Scale = 0x12C
@@ -304,19 +304,15 @@ ProximityPrompt.KeyCode = 0x10C
 ProximityPrompt.MaxActivationDistance = 0x110
 ProximityPrompt.ObjectText = 0xB8
 ProximityPrompt.RequiresLineOfSight = 0x11F
-RakNet.ConvertItemEnumToString = 0x4CEAA40
-RakNet.RakPeer = 0x744FDF0
-RakNet.ReportNetworkError = 0x4D97570
-Raycast.FastClusterEntity = 0x74B61E0
-RbxTransport.ClientSend = 0x4189E70
-RbxTransport.FailureFallbackToRbxTransport = 0x6A1C015
-RbxTransport.RbxTransportConnection = 0x74B6E80
-RbxTransport.RtcAppConnection = 0x743A6F0
-RemoteEvent.FireAllClients = 0x3AC3FA0
-RemoteEvent.FireClient = 0x3AC3D80
-RemoteEvent.FireServer = 0x3AC3BF0
-RemoteEvent.InvokeClient = 0x3B8ECD0
-RemoteEvent.InvokeServer = 0x3B8E9D0
+RakNet.ConvertItemEnumToString = 0x4DB12C0
+RakNet.RakPeer = 0x75B0990
+Raycast.FastClusterEntity = 0x76184C0
+RbxTransport.ClientSend = 0x45EB960
+RbxTransport.RbxTransportConnection = 0x76191C0
+RbxTransport.RtcAppConnection = 0x7574760
+RemoteEvent.FireAllClients = 0x3FE3390
+RemoteEvent.FireClient = 0x3FE3170
+RemoteEvent.FireServer = 0x3FE2FE0
 RenderJob.FakeDataModel = 0x38
 RenderJob.RealDataModel = 0x1F0
 RenderJob.RenderView = 0x1E0
@@ -332,19 +328,18 @@ Script.Hash = 0x188
 ScriptContext.LuaState = 0x200
 ScriptContext.LuaStateAlt = 0x208
 ScriptContext.RequireBypass = 0x0
-ScriptContext.VTable = 0x742C360
+ScriptContext.VTable = 0x7566088
 ScriptContext.VTableSub = 0x726A228
 ScriptContext.VTableSubSlot = 0x98
 Seat.Occupant = 0x200
-Sky.CubeTextures = 0x3E53340
-Sky.DrawCubeCall = 0x3E56E10
-Sky.DrawSkyEnv = 0x3E56E10
-Sky.DrawSkyPixel = 0x3E56E10
-Sky.DrawStars = 0x3E56E10
-Sky.DrawSun = 0x3E56E10
+Sky.CubeTextures = 0x4300840
+Sky.DrawCubeCall = 0x4304310
+Sky.DrawSkyEnv = 0x4304310
+Sky.DrawSkyPixel = 0x4304310
+Sky.DrawStars = 0x4304310
+Sky.DrawSun = 0x4304310
 Sky.MoonAngularSize = 0x22C
 Sky.MoonTextureId = 0xB0
-Sky.SkyThread = 0x3E535E0
 Sky.SkyboxBk = 0xE0
 Sky.SkyboxDn = 0x110
 Sky.SkyboxFt = 0x140
@@ -383,7 +378,7 @@ SurfaceAppearance.EmissiveTint = 0x1CC
 SurfaceAppearance.MetalnessMap = 0x110
 SurfaceAppearance.NormalMap = 0x140
 SurfaceAppearance.RoughnessMap = 0x170
-Task.TaskWait = 0x213D4F0
+Task.TaskWait = 0x21ACB90
 TaskScheduler.JobEnd = 0xD0
 TaskScheduler.JobName = 0x18
 TaskScheduler.JobStart = 0xC8

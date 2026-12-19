@@ -1,6 +1,6 @@
 {
- "version": "version-70bb79661b974de9",
- "time": "2026-12-08 22:04:24",
+ "version": "version-c1f9d027352b4852",
+ "time": "2026-12-19 20:13:33",
  "types": {
   "Task": {
    "TaskWait": "uintptr_t"
@@ -30,16 +30,13 @@
   },
   "RbxTransport": {
    "ClientSend": "uintptr_t",
-   "FailureFallbackToRbxTransport": "uintptr_t",
    "RbxTransportConnection": "uintptr_t",
    "RtcAppConnection": "uintptr_t"
   },
   "RemoteEvent": {
    "FireAllClients": "uintptr_t",
    "FireClient": "uintptr_t",
-   "FireServer": "uintptr_t",
-   "InvokeClient": "uintptr_t",
-   "InvokeServer": "uintptr_t"
+   "FireServer": "uintptr_t"
   },
   "Sky": {
    "CubeTextures": "uintptr_t",
@@ -50,7 +47,6 @@
    "DrawSun": "uintptr_t",
    "MoonAngularSize": "uintptr_t",
    "MoonTextureId": "uintptr_t",
-   "SkyThread": "uintptr_t",
    "SkyboxBk": "uintptr_t",
    "SkyboxDn": "uintptr_t",
    "SkyboxFt": "uintptr_t",
@@ -64,8 +60,7 @@
   },
   "RakNet": {
    "ConvertItemEnumToString": "uintptr_t",
-   "RakPeer": "uintptr_t",
-   "ReportNetworkError": "uintptr_t"
+   "RakPeer": "uintptr_t"
   },
   "Misc": {
    "Adornee": "uintptr_t",

@@ -2,11 +2,11 @@
 
 /*                  https://roblox-dump.vercel.app
 
-/*  Total Offsets   :  424
+/*  Total Offsets   :  419
 
-/*  Dumped At       : 21:04 08/12/2026 (GMT)
+/*  Dumped At       : 19:13 19/12/2026 (GMT)
 
-/*  Dumped In       : 138,8s
+/*  Dumped In       : 47,7s
 
 */
 #pragma once
@@ -14,7 +14,7 @@
 #include <string>
 
 namespace Offsets {
-    inline std::string ClientVersion = "version-70bb79661b974de9";
+    inline std::string ClientVersion = "version-c1f9d027352b4852";
 
     namespace AnimationTrack {
         inline constexpr uintptr_t Animation = 0xA0;
@@ -231,7 +231,7 @@ namespace Offsets {
         inline constexpr uintptr_t ClassBase = 0x1B0;
         inline constexpr uintptr_t ClassDescriptor = 0x18;
         inline constexpr uintptr_t ClassName = 0x8;
-        inline constexpr uintptr_t FireTouchInterest = 0xA44F40;
+        inline constexpr uintptr_t FireTouchInterest = 0xB1A8D0;
         inline constexpr uintptr_t Name = 0x0;
         inline constexpr uintptr_t NameContainer = 0x68;
         inline constexpr uintptr_t Parent = 0x60;
@@ -310,10 +310,10 @@ namespace Offsets {
     namespace Misc {
         inline constexpr uintptr_t Adornee = 0xD8;
         inline constexpr uintptr_t AnimationId = 0xA8;
-        inline constexpr uintptr_t PrintIdentity = 0x2134930;
-        inline constexpr uintptr_t RbxTransportConnection = 0x74B6E80;
+        inline constexpr uintptr_t PrintIdentity = 0x21A3F80;
+        inline constexpr uintptr_t RbxTransportConnection = 0x76191C0;
         inline constexpr uintptr_t StringLength = 0x10;
-        inline constexpr uintptr_t UnregisteredValueGetSet = 0x753F150;
+        inline constexpr uintptr_t UnregisteredValueGetSet = 0x7679EF8;
         inline constexpr uintptr_t Value = 0xA0;
     }
     namespace Model {
@@ -404,25 +404,21 @@ namespace Offsets {
         inline constexpr uintptr_t RequiresLineOfSight = 0x11F;
     }
     namespace RakNet {
-        inline constexpr uintptr_t ConvertItemEnumToString = 0x4CEAA40;
-        inline constexpr uintptr_t RakPeer = 0x744FDF0;
-        inline constexpr uintptr_t ReportNetworkError = 0x4D97570;
+        inline constexpr uintptr_t ConvertItemEnumToString = 0x4DB12C0;
+        inline constexpr uintptr_t RakPeer = 0x75B0990;
     }
     namespace Raycast {
-        inline constexpr uintptr_t FastClusterEntity = 0x74B61E0;
+        inline constexpr uintptr_t FastClusterEntity = 0x76184C0;
     }
     namespace RbxTransport {
-        inline constexpr uintptr_t ClientSend = 0x4189E70;
-        inline constexpr uintptr_t FailureFallbackToRbxTransport = 0x6A1C015;
-        inline constexpr uintptr_t RbxTransportConnection = 0x74B6E80;
-        inline constexpr uintptr_t RtcAppConnection = 0x743A6F0;
+        inline constexpr uintptr_t ClientSend = 0x45EB960;
+        inline constexpr uintptr_t RbxTransportConnection = 0x76191C0;
+        inline constexpr uintptr_t RtcAppConnection = 0x7574760;
     }
     namespace RemoteEvent {
-        inline constexpr uintptr_t FireAllClients = 0x3AC3FA0;
-        inline constexpr uintptr_t FireClient = 0x3AC3D80;
-        inline constexpr uintptr_t FireServer = 0x3AC3BF0;
-        inline constexpr uintptr_t InvokeClient = 0x3B8ECD0;
-        inline constexpr uintptr_t InvokeServer = 0x3B8E9D0;
+        inline constexpr uintptr_t FireAllClients = 0x3FE3390;
+        inline constexpr uintptr_t FireClient = 0x3FE3170;
+        inline constexpr uintptr_t FireServer = 0x3FE2FE0;
     }
     namespace RenderJob {
         inline constexpr uintptr_t FakeDataModel = 0x38;
@@ -448,7 +444,7 @@ namespace Offsets {
         inline constexpr uintptr_t LuaState = 0x200;
         inline constexpr uintptr_t LuaStateAlt = 0x208;
         inline constexpr uintptr_t RequireBypass = 0x0;
-        inline constexpr uintptr_t VTable = 0x742C360;
+        inline constexpr uintptr_t VTable = 0x7566088;
         inline constexpr uintptr_t VTableSub = 0x726A228;
         inline constexpr uintptr_t VTableSubSlot = 0x98;
     }
@@ -456,15 +452,14 @@ namespace Offsets {
         inline constexpr uintptr_t Occupant = 0x200;
     }
     namespace Sky {
-        inline constexpr uintptr_t CubeTextures = 0x3E53340;
-        inline constexpr uintptr_t DrawCubeCall = 0x3E56E10;
-        inline constexpr uintptr_t DrawSkyEnv = 0x3E56E10;
-        inline constexpr uintptr_t DrawSkyPixel = 0x3E56E10;
-        inline constexpr uintptr_t DrawStars = 0x3E56E10;
-        inline constexpr uintptr_t DrawSun = 0x3E56E10;
+        inline constexpr uintptr_t CubeTextures = 0x4300840;
+        inline constexpr uintptr_t DrawCubeCall = 0x4304310;
+        inline constexpr uintptr_t DrawSkyEnv = 0x4304310;
+        inline constexpr uintptr_t DrawSkyPixel = 0x4304310;
+        inline constexpr uintptr_t DrawStars = 0x4304310;
+        inline constexpr uintptr_t DrawSun = 0x4304310;
         inline constexpr uintptr_t MoonAngularSize = 0x22C;
         inline constexpr uintptr_t MoonTextureId = 0xB0;
-        inline constexpr uintptr_t SkyThread = 0x3E535E0;
         inline constexpr uintptr_t SkyboxBk = 0xE0;
         inline constexpr uintptr_t SkyboxDn = 0x110;
         inline constexpr uintptr_t SkyboxFt = 0x140;
@@ -517,7 +512,7 @@ namespace Offsets {
         inline constexpr uintptr_t RoughnessMap = 0x170;
     }
     namespace Task {
-        inline constexpr uintptr_t TaskWait = 0x213D4F0;
+        inline constexpr uintptr_t TaskWait = 0x21ACB90;
     }
     namespace TaskScheduler {
         inline constexpr uintptr_t JobEnd = 0xD0;

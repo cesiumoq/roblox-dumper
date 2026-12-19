@@ -2,17 +2,17 @@
 
 /*                  https://roblox-dump.vercel.app
 
-/*  Total Offsets   :  424
+/*  Total Offsets   :  419
 
-/*  Dumped At       : 21:04 08/12/2026 (GMT)
+/*  Dumped At       : 19:13 19/12/2026 (GMT)
 
-/*  Dumped In       : 138,8s
+/*  Dumped In       : 47,7s
 
 */
 #pragma once
 #include <cstdint>
 
-/* ClientVersion: "version-70bb79661b974de9" */
+/* ClientVersion: "version-c1f9d027352b4852" */
 
 struct AnimationTrack {
     uintptr_t Animation; // 0xA0
@@ -258,7 +258,7 @@ struct Instance {
     uintptr_t NameContainer; // 0x68
     uintptr_t ChildrenStart; // 0x70
     uintptr_t ClassBase; // 0x1B0
-    uintptr_t FireTouchInterest; // 0xA44F40
+    uintptr_t FireTouchInterest; // 0xB1A8D0
 };
 
 struct LRUHolder {
@@ -344,9 +344,9 @@ struct Misc {
     uintptr_t Value; // 0xA0
     uintptr_t AnimationId; // 0xA8
     uintptr_t Adornee; // 0xD8
-    uintptr_t PrintIdentity; // 0x2134930
-    uintptr_t RbxTransportConnection; // 0x74B6E80
-    uintptr_t UnregisteredValueGetSet; // 0x753F150
+    uintptr_t PrintIdentity; // 0x21A3F80
+    uintptr_t RbxTransportConnection; // 0x76191C0
+    uintptr_t UnregisteredValueGetSet; // 0x7679EF8
 };
 
 struct Model {
@@ -448,28 +448,24 @@ struct ProximityPrompt {
 };
 
 struct RakNet {
-    uintptr_t ConvertItemEnumToString; // 0x4CEAA40
-    uintptr_t ReportNetworkError; // 0x4D97570
-    uintptr_t RakPeer; // 0x744FDF0
+    uintptr_t ConvertItemEnumToString; // 0x4DB12C0
+    uintptr_t RakPeer; // 0x75B0990
 };
 
 struct Raycast {
-    uintptr_t FastClusterEntity; // 0x74B61E0
+    uintptr_t FastClusterEntity; // 0x76184C0
 };
 
 struct RbxTransport {
-    uintptr_t ClientSend; // 0x4189E70
-    uintptr_t FailureFallbackToRbxTransport; // 0x6A1C015
-    uintptr_t RtcAppConnection; // 0x743A6F0
-    uintptr_t RbxTransportConnection; // 0x74B6E80
+    uintptr_t ClientSend; // 0x45EB960
+    uintptr_t RtcAppConnection; // 0x7574760
+    uintptr_t RbxTransportConnection; // 0x76191C0
 };
 
 struct RemoteEvent {
-    uintptr_t FireServer; // 0x3AC3BF0
-    uintptr_t FireClient; // 0x3AC3D80
-    uintptr_t FireAllClients; // 0x3AC3FA0
-    uintptr_t InvokeServer; // 0x3B8E9D0
-    uintptr_t InvokeClient; // 0x3B8ECD0
+    uintptr_t FireServer; // 0x3FE2FE0
+    uintptr_t FireClient; // 0x3FE3170
+    uintptr_t FireAllClients; // 0x3FE3390
 };
 
 struct RenderJob {
@@ -502,7 +498,7 @@ struct ScriptContext {
     uintptr_t LuaState; // 0x200
     uintptr_t LuaStateAlt; // 0x208
     uintptr_t VTableSub; // 0x726A228
-    uintptr_t VTable; // 0x742C360
+    uintptr_t VTable; // 0x7566088
 };
 
 struct Seat {
@@ -522,13 +518,12 @@ struct Sky {
     uintptr_t SunAngularSize; // 0x224
     uintptr_t MoonAngularSize; // 0x22C
     uintptr_t StarCount; // 0x230
-    uintptr_t CubeTextures; // 0x3E53340
-    uintptr_t SkyThread; // 0x3E535E0
-    uintptr_t DrawCubeCall; // 0x3E56E10
-    uintptr_t DrawSkyEnv; // 0x3E56E10
-    uintptr_t DrawSkyPixel; // 0x3E56E10
-    uintptr_t DrawStars; // 0x3E56E10
-    uintptr_t DrawSun; // 0x3E56E10
+    uintptr_t CubeTextures; // 0x4300840
+    uintptr_t DrawCubeCall; // 0x4304310
+    uintptr_t DrawSkyEnv; // 0x4304310
+    uintptr_t DrawSkyPixel; // 0x4304310
+    uintptr_t DrawStars; // 0x4304310
+    uintptr_t DrawSun; // 0x4304310
 };
 
 struct Sound {
@@ -578,7 +573,7 @@ struct SurfaceAppearance {
 };
 
 struct Task {
-    uintptr_t TaskWait; // 0x213D4F0
+    uintptr_t TaskWait; // 0x21ACB90
 };
 
 struct TaskScheduler {

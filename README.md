@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="docs/banner.svg" alt="Roblox Dump version-70bb79661b974de9" width="100%">
+  <img src="docs/banner.svg" alt="Roblox Dump version-c1f9d027352b4852" width="100%">
 </p>
 
 <p align="center">
   <a href="https://roblox-dump.vercel.app">roblox-dump.vercel.app</a><br>
-  <sub>Last updated 08/12/2026 22:04</sub>
+  <sub>Last updated 19/12/2026 20:13</sub>
 </p>
 
 ## Output
@@ -23,7 +23,7 @@ misc/
   report.txt
 ```
 
-The same files are generated to `dump/version-70bb79661b974de9/` on every run.
+The same files are generated to `dump/version-c1f9d027352b4852/` on every run.
 
 ## Repository layout
 

@@ -1,10 +1,10 @@
 {
- "version": "version-70bb79661b974de9",
- "time": "2026-12-08 22:04:24",
- "total": 424,
+ "version": "version-c1f9d027352b4852",
+ "time": "2026-12-19 20:13:33",
+ "total": 419,
  "classes": {
   "Task": {
-   "TaskWait": 34854128
+   "TaskWait": 35310480
   },
   "Instance": {
    "ChildrenEnd": 8,
@@ -12,7 +12,7 @@
    "ClassBase": 432,
    "ClassDescriptor": 24,
    "ClassName": 8,
-   "FireTouchInterest": 10768192,
+   "FireTouchInterest": 11643088,
    "Name": 0,
    "NameContainer": 104,
    "Parent": 96,
@@ -22,36 +22,32 @@
    "LuaState": 512,
    "LuaStateAlt": 520,
    "RequireBypass": 0,
-   "VTable": 121815904,
+   "VTable": 123101320,
    "VTableSub": 119972392,
    "VTableSubSlot": 152
   },
   "Raycast": {
-   "FastClusterEntity": 122380768
+   "FastClusterEntity": 123831488
   },
   "RbxTransport": {
-   "ClientSend": 68722288,
-   "FailureFallbackToRbxTransport": 111263765,
-   "RbxTransportConnection": 122384000,
-   "RtcAppConnection": 121874160
+   "ClientSend": 73316704,
+   "RbxTransportConnection": 123834816,
+   "RtcAppConnection": 123160416
   },
   "RemoteEvent": {
-   "FireAllClients": 61620128,
-   "FireClient": 61619584,
-   "FireServer": 61619184,
-   "InvokeClient": 62450896,
-   "InvokeServer": 62450128
+   "FireAllClients": 66990992,
+   "FireClient": 66990448,
+   "FireServer": 66990048
   },
   "Sky": {
-   "CubeTextures": 65352512,
-   "DrawCubeCall": 65367568,
-   "DrawSkyEnv": 65367568,
-   "DrawSkyPixel": 65367568,
-   "DrawStars": 65367568,
-   "DrawSun": 65367568,
+   "CubeTextures": 70256704,
+   "DrawCubeCall": 70271760,
+   "DrawSkyEnv": 70271760,
+   "DrawSkyPixel": 70271760,
+   "DrawStars": 70271760,
+   "DrawSun": 70271760,
    "MoonAngularSize": 556,
    "MoonTextureId": 176,
-   "SkyThread": 65353184,
    "SkyboxBk": 224,
    "SkyboxDn": 272,
    "SkyboxFt": 320,
@@ -64,17 +60,16 @@
    "SunTextureId": 512
   },
   "RakNet": {
-   "ConvertItemEnumToString": 80652864,
-   "RakPeer": 121961968,
-   "ReportNetworkError": 81360240
+   "ConvertItemEnumToString": 81466048,
+   "RakPeer": 123406736
   },
   "Misc": {
    "Adornee": 216,
    "AnimationId": 168,
-   "PrintIdentity": 34818352,
-   "RbxTransportConnection": 122384000,
+   "PrintIdentity": 35274624,
+   "RbxTransportConnection": 123834816,
    "StringLength": 16,
-   "UnregisteredValueGetSet": 122941776,
+   "UnregisteredValueGetSet": 124231416,
    "Value": 160
   },
   "AnimationTrack": {

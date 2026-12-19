@@ -1,0 +1,60 @@
+{
+ "functions": [
+  {
+   "name": "ClientSend",
+   "rva": "0x45EB960"
+  },
+  {
+   "name": "ConvertItemEnumToString",
+   "rva": "0x4DB12C0"
+  },
+  {
+   "name": "CubeTextures",
+   "rva": "0x4300840"
+  },
+  {
+   "name": "DrawCubeCall",
+   "rva": "0x4304310"
+  },
+  {
+   "name": "DrawSkyEnv",
+   "rva": "0x4304310"
+  },
+  {
+   "name": "DrawSkyPixel",
+   "rva": "0x4304310"
+  },
+  {
+   "name": "DrawStars",
+   "rva": "0x4304310"
+  },
+  {
+   "name": "DrawSun",
+   "rva": "0x4304310"
+  },
+  {
+   "name": "FireAllClients",
+   "rva": "0x3FE3390"
+  },
+  {
+   "name": "FireClient",
+   "rva": "0x3FE3170"
+  },
+  {
+   "name": "FireServer",
+   "rva": "0x3FE2FE0"
+  },
+  {
+   "name": "FireTouchInterest",
+   "rva": "0xB1A8D0"
+  },
+  {
+   "name": "PrintIdentity",
+   "rva": "0x21A3F80"
+  },
+  {
+   "name": "TaskWait",
+   "rva": "0x21ACB90"
+  }
+ ]
+}

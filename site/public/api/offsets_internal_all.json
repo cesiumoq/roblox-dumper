@@ -709,7 +709,7 @@
    },
    {
     "name": "FireTouchInterest",
-    "rva": "0xA44F40"
+    "rva": "0xB1A8D0"
    },
    {
     "name": "Name",
@@ -971,11 +971,11 @@
    },
    {
     "name": "PrintIdentity",
-    "rva": "0x2134930"
+    "rva": "0x21A3F80"
    },
    {
     "name": "RbxTransportConnection",
-    "rva": "0x74B6E80"
+    "rva": "0x76191C0"
    },
    {
     "name": "StringLength",
@@ -983,7 +983,7 @@
    },
    {
     "name": "UnregisteredValueGetSet",
-    "rva": "0x753F150"
+    "rva": "0x7679EF8"
    },
    {
     "name": "Value",
@@ -1275,61 +1275,45 @@
   "RakNet": [
    {
     "name": "ConvertItemEnumToString",
-    "rva": "0x4CEAA40"
+    "rva": "0x4DB12C0"
    },
    {
     "name": "RakPeer",
-    "rva": "0x744FDF0"
-   },
-   {
-    "name": "ReportNetworkError",
-    "rva": "0x4D97570"
+    "rva": "0x75B0990"
    }
   ],
   "Raycast": [
    {
     "name": "FastClusterEntity",
-    "rva": "0x74B61E0"
+    "rva": "0x76184C0"
    }
   ],
   "RbxTransport": [
    {
     "name": "ClientSend",
-    "rva": "0x4189E70"
-   },
-   {
-    "name": "FailureFallbackToRbxTransport",
-    "rva": "0x6A1C015"
+    "rva": "0x45EB960"
    },
    {
     "name": "RbxTransportConnection",
-    "rva": "0x74B6E80"
+    "rva": "0x76191C0"
    },
    {
     "name": "RtcAppConnection",
-    "rva": "0x743A6F0"
+    "rva": "0x7574760"
    }
   ],
   "RemoteEvent": [
    {
     "name": "FireAllClients",
-    "rva": "0x3AC3FA0"
+    "rva": "0x3FE3390"
    },
    {
     "name": "FireClient",
-    "rva": "0x3AC3D80"
+    "rva": "0x3FE3170"
    },
    {
     "name": "FireServer",
-    "rva": "0x3AC3BF0"
-   },
-   {
-    "name": "InvokeClient",
-    "rva": "0x3B8ECD0"
-   },
-   {
-    "name": "InvokeServer",
-    "rva": "0x3B8E9D0"
+    "rva": "0x3FE2FE0"
    }
   ],
   "RenderJob": [
@@ -1403,7 +1387,7 @@
    },
    {
     "name": "VTable",
-    "rva": "0x742C360"
+    "rva": "0x7566088"
    },
    {
     "name": "VTableSub",
@@ -1423,27 +1407,27 @@
   "Sky": [
    {
     "name": "CubeTextures",
-    "rva": "0x3E53340"
+    "rva": "0x4300840"
    },
    {
     "name": "DrawCubeCall",
-    "rva": "0x3E56E10"
+    "rva": "0x4304310"
    },
    {
     "name": "DrawSkyEnv",
-    "rva": "0x3E56E10"
+    "rva": "0x4304310"
    },
    {
     "name": "DrawSkyPixel",
-    "rva": "0x3E56E10"
+    "rva": "0x4304310"
    },
    {
     "name": "DrawStars",
-    "rva": "0x3E56E10"
+    "rva": "0x4304310"
    },
    {
     "name": "DrawSun",
-    "rva": "0x3E56E10"
+    "rva": "0x4304310"
    },
    {
     "name": "MoonAngularSize",
@@ -1452,10 +1436,6 @@
    {
     "name": "MoonTextureId",
     "rva": "0xB0"
-   },
-   {
-    "name": "SkyThread",
-    "rva": "0x3E535E0"
    },
    {
     "name": "SkyboxBk",
@@ -1625,7 +1605,7 @@
   "Task": [
    {
     "name": "TaskWait",
-    "rva": "0x213D4F0"
+    "rva": "0x21ACB90"
    }
   ],
   "TaskScheduler": [

@@ -2,11 +2,11 @@
 
 /*                  https://roblox-dump.vercel.app
 
-/*  Total Offsets   :  424
+/*  Total Offsets   :  419
 
-/*  Dumped At       : 21:04 08/12/2026 (GMT)
+/*  Dumped At       : 19:13 19/12/2026 (GMT)
 
-/*  Dumped In       : 138,7s
+/*  Dumped In       : 47,5s
 
 */
 using System;
@@ -14,7 +14,7 @@ namespace Offsets
 {
     public static class Info
     {
-        public const string ClientVersion = "version-70bb79661b974de9";
+        public const string ClientVersion = "version-c1f9d027352b4852";
     }
     public static class AnimationTrack
     {
@@ -257,7 +257,7 @@ namespace Offsets
         public const long ClassBase = 0x1b0;
         public const long ClassDescriptor = 0x18;
         public const long ClassName = 0x8;
-        public const long FireTouchInterest = 0xa44f40;
+        public const long FireTouchInterest = 0xb1a8d0;
         public const long Name = 0x0;
         public const long NameContainer = 0x68;
         public const long Parent = 0x60;
@@ -345,10 +345,10 @@ namespace Offsets
     {
         public const long Adornee = 0xd8;
         public const long AnimationId = 0xa8;
-        public const long PrintIdentity = 0x2134930;
-        public const long RbxTransportConnection = 0x74b6e80;
+        public const long PrintIdentity = 0x21a3f80;
+        public const long RbxTransportConnection = 0x76191c0;
         public const long StringLength = 0x10;
-        public const long UnregisteredValueGetSet = 0x753f150;
+        public const long UnregisteredValueGetSet = 0x7679ef8;
         public const long Value = 0xa0;
     }
     public static class Model
@@ -451,28 +451,24 @@ namespace Offsets
     }
     public static class RakNet
     {
-        public const long ConvertItemEnumToString = 0x4ceaa40;
-        public const long RakPeer = 0x744fdf0;
-        public const long ReportNetworkError = 0x4d97570;
+        public const long ConvertItemEnumToString = 0x4db12c0;
+        public const long RakPeer = 0x75b0990;
     }
     public static class Raycast
     {
-        public const long FastClusterEntity = 0x74b61e0;
+        public const long FastClusterEntity = 0x76184c0;
     }
     public static class RbxTransport
     {
-        public const long ClientSend = 0x4189e70;
-        public const long FailureFallbackToRbxTransport = 0x6a1c015;
-        public const long RbxTransportConnection = 0x74b6e80;
-        public const long RtcAppConnection = 0x743a6f0;
+        public const long ClientSend = 0x45eb960;
+        public const long RbxTransportConnection = 0x76191c0;
+        public const long RtcAppConnection = 0x7574760;
     }
     public static class RemoteEvent
     {
-        public const long FireAllClients = 0x3ac3fa0;
-        public const long FireClient = 0x3ac3d80;
-        public const long FireServer = 0x3ac3bf0;
-        public const long InvokeClient = 0x3b8ecd0;
-        public const long InvokeServer = 0x3b8e9d0;
+        public const long FireAllClients = 0x3fe3390;
+        public const long FireClient = 0x3fe3170;
+        public const long FireServer = 0x3fe2fe0;
     }
     public static class RenderJob
     {
@@ -503,7 +499,7 @@ namespace Offsets
         public const long LuaState = 0x200;
         public const long LuaStateAlt = 0x208;
         public const long RequireBypass = 0x0;
-        public const long VTable = 0x742c360;
+        public const long VTable = 0x7566088;
         public const long VTableSub = 0x726a228;
         public const long VTableSubSlot = 0x98;
     }
@@ -513,15 +509,14 @@ namespace Offsets
     }
     public static class Sky
     {
-        public const long CubeTextures = 0x3e53340;
-        public const long DrawCubeCall = 0x3e56e10;
-        public const long DrawSkyEnv = 0x3e56e10;
-        public const long DrawSkyPixel = 0x3e56e10;
-        public const long DrawStars = 0x3e56e10;
-        public const long DrawSun = 0x3e56e10;
+        public const long CubeTextures = 0x4300840;
+        public const long DrawCubeCall = 0x4304310;
+        public const long DrawSkyEnv = 0x4304310;
+        public const long DrawSkyPixel = 0x4304310;
+        public const long DrawStars = 0x4304310;
+        public const long DrawSun = 0x4304310;
         public const long MoonAngularSize = 0x22c;
         public const long MoonTextureId = 0xb0;
-        public const long SkyThread = 0x3e535e0;
         public const long SkyboxBk = 0xe0;
         public const long SkyboxDn = 0x110;
         public const long SkyboxFt = 0x140;
@@ -581,7 +576,7 @@ namespace Offsets
     }
     public static class Task
     {
-        public const long TaskWait = 0x213d4f0;
+        public const long TaskWait = 0x21acb90;
     }
     public static class TaskScheduler
     {

@@ -1,22 +1,18 @@
 {
  "functions": {
-  "ClientSend": "0x4189E70",
-  "ConvertItemEnumToString": "0x4CEAA40",
-  "CubeTextures": "0x3E53340",
-  "DrawCubeCall": "0x3E56E10",
-  "DrawSkyEnv": "0x3E56E10",
-  "DrawSkyPixel": "0x3E56E10",
-  "DrawStars": "0x3E56E10",
-  "DrawSun": "0x3E56E10",
-  "FireAllClients": "0x3AC3FA0",
-  "FireClient": "0x3AC3D80",
-  "FireServer": "0x3AC3BF0",
-  "FireTouchInterest": "0xA44F40",
-  "InvokeClient": "0x3B8ECD0",
-  "InvokeServer": "0x3B8E9D0",
-  "PrintIdentity": "0x2134930",
-  "ReportNetworkError": "0x4D97570",
-  "SkyThread": "0x3E535E0",
-  "TaskWait": "0x213D4F0"
+  "ClientSend": "0x45EB960",
+  "ConvertItemEnumToString": "0x4DB12C0",
+  "CubeTextures": "0x4300840",
+  "DrawCubeCall": "0x4304310",
+  "DrawSkyEnv": "0x4304310",
+  "DrawSkyPixel": "0x4304310",
+  "DrawStars": "0x4304310",
+  "DrawSun": "0x4304310",
+  "FireAllClients": "0x3FE3390",
+  "FireClient": "0x3FE3170",
+  "FireServer": "0x3FE2FE0",
+  "FireTouchInterest": "0xB1A8D0",
+  "PrintIdentity": "0x21A3F80",
+  "TaskWait": "0x21ACB90"
  }
 }

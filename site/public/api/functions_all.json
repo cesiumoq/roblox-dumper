@@ -2,75 +2,59 @@
  "functions": [
   {
    "name": "ClientSend",
-   "rva": "0x4189E70"
+   "rva": "0x45EB960"
   },
   {
    "name": "ConvertItemEnumToString",
-   "rva": "0x4CEAA40"
+   "rva": "0x4DB12C0"
   },
   {
    "name": "CubeTextures",
-   "rva": "0x3E53340"
+   "rva": "0x4300840"
   },
   {
    "name": "DrawCubeCall",
-   "rva": "0x3E56E10"
+   "rva": "0x4304310"
   },
   {
    "name": "DrawSkyEnv",
-   "rva": "0x3E56E10"
+   "rva": "0x4304310"
   },
   {
    "name": "DrawSkyPixel",
-   "rva": "0x3E56E10"
+   "rva": "0x4304310"
   },
   {
    "name": "DrawStars",
-   "rva": "0x3E56E10"
+   "rva": "0x4304310"
   },
   {
    "name": "DrawSun",
-   "rva": "0x3E56E10"
+   "rva": "0x4304310"
   },
   {
    "name": "FireAllClients",
-   "rva": "0x3AC3FA0"
+   "rva": "0x3FE3390"
   },
   {
    "name": "FireClient",
-   "rva": "0x3AC3D80"
+   "rva": "0x3FE3170"
   },
   {
    "name": "FireServer",
-   "rva": "0x3AC3BF0"
+   "rva": "0x3FE2FE0"
   },
   {
    "name": "FireTouchInterest",
-   "rva": "0xA44F40"
-  },
-  {
-   "name": "InvokeClient",
-   "rva": "0x3B8ECD0"
-  },
-  {
-   "name": "InvokeServer",
-   "rva": "0x3B8E9D0"
+   "rva": "0xB1A8D0"
   },
   {
    "name": "PrintIdentity",
-   "rva": "0x2134930"
-  },
-  {
-   "name": "ReportNetworkError",
-   "rva": "0x4D97570"
-  },
-  {
-   "name": "SkyThread",
-   "rva": "0x3E535E0"
+   "rva": "0x21A3F80"
   },
   {
    "name": "TaskWait",
-   "rva": "0x213D4F0"
+   "rva": "0x21ACB90"
   }
  ]
 }
