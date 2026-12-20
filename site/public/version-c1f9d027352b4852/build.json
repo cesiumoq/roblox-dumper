@@ -1,10 +1,10 @@
 {
  "build_number": "c1f9d027352b4852",
- "generated_at": "2026-12-20T00:06:04Z",
+ "generated_at": "2026-12-20T00:14:27Z",
  "dump_seconds": 43.2,
  "valid": true,
  "offsets": {
-  "count": 421
+  "count": 26425
  },
  "fflags": {
   "count": 15537
@@ -13,7 +13,7 @@
   "count": 16
  },
  "classes": {
-  "count": 78
+  "count": 873
  },
  "bytecode": {
   "key_value": "0x826e4a46",

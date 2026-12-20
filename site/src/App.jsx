@@ -7,6 +7,7 @@ const NAV = [
   ["offsets", "Offsets", "external"],
   ["offsetsint", "Offsets int.", "internal"],
   ["fflags", "FFlags", "external"],
+  ["bytecode", "Bytecode", "external"],
   ["functions", "Functions", "internal"],
   ["downloads", "Downloads"],
   ["api", "API"],
@@ -17,14 +18,23 @@ const SOURCES = {
   offsets: "api/offsets_all.json",
   offsetsint: "api/offsets_internal_all.json",
   fflags: "api/fflags_all.json",
+  bytecode: "api/bytecode.json",
   functions: "api/functions_all.json",
 };
 
 const FILE_LINKS = {
   offsets: ["offsets.hpp", "offsets.cs", "offsets.json", "OffsetsHex.json", "offsets.txt", "offsets_all.json", "struct.hpp", "types.json"],
   fflags: ["fflags.hpp", "fflags.cs", "fflags.json", "FFlagsHex.json", "fflags.txt", "fflags_all.json"],
+  bytecode: ["bytecode.hpp", "bytecode.cs", "bytecode.json"],
   functions: ["functions.hpp", "functions.cs", "functions.json", "functions_all.json"],
 };
+
+const BYTECODE_BINS = [
+  "signature_constant.bin",
+  "signature_linear_a.bin",
+  "signature_linear_b.bin",
+  "signature_quadratic.bin",
+];
 
 function flattenModules(data) {
   const rows = [];
@@ -42,6 +52,18 @@ function rowsFor(view, data) {
       return flattenModules(data);
     case "fflags":
       return (data.flags || []).map((f) => ({ name: f.name, rva: f.rva }));
+    case "bytecode": {
+      const rows = [];
+      for (const [k, v] of Object.entries(data.native || {})) rows.push({ name: `Native::${k}`, value: v, detail: "function RVA" });
+      for (const [k, v] of Object.entries(data.tables || {})) rows.push({ name: `Tables::${k}`, value: v, detail: "table RVA" });
+      rows.push({ name: "Key", value: data.key_value || "-", detail: "uint32 at Native::Key" });
+      if (Array.isArray(data.layout)) rows.push({ name: "Layout", value: data.layout.join(" / "), detail: "table order" });
+      if (data.version) rows.push({ name: "Version", value: data.version, detail: "client build" });
+      for (const [fn, f] of Object.entries(data.files || {})) {
+        rows.push({ name: fn, value: `${f.size} bytes`, detail: `${f.table} / sha256 ${String(f.sha256 || "").slice(0, 16)}...` });
+      }
+      return rows;
+    }
     case "functions":
       return (data.functions || []).map((f) => ({ name: f.name, rva: f.rva }));
     default:
@@ -53,6 +75,7 @@ const COLUMNS = {
   offsets: [["name", "Name"], ["module", "Class"], ["rva", "RVA"]],
   offsetsint: [["name", "Name"], ["module", "Class"], ["rva", "RVA"]],
   fflags: [["name", "Flag"], ["rva", "RVA"]],
+  bytecode: [["name", "Name"], ["value", "Value"], ["detail", "Detail"]],
   functions: [["name", "Function"], ["rva", "RVA"]],
 };
 
@@ -266,6 +289,7 @@ export default function App() {
         {view === "overview" && <Overview build={build} meta={meta} go={selectView} viewer={viewer} />}
         {view === "status" && <Status build={build} meta={meta} viewer={viewer} />}
         {view === "api" && <Api build={build} />}
+        {view === "bytecode" && <BytecodePanel meta={meta} viewer={viewer} />}
         {view === "downloads" && <Downloads viewer={viewer} />}
         {view === "favorites" && <FavoritesView favorites={favorites} go={selectView} />}
 
@@ -291,6 +315,7 @@ function Overview({ build, meta, go, viewer }) {
     ["offsets", String(meta?.offsets?.count ?? "-"), "offsets"],
     ["fflags", String(meta?.fflags?.count ?? "-"), "fflags"],
     ["functions", String(meta?.functions?.count ?? "-"), "functions"],
+    ["bytecode", meta?.bytecode?.key_value ?? "-", "bytecode key"],
     ["classes", String(meta?.classes?.count ?? "-"), "classes"],
   ];
   return (
@@ -311,12 +336,38 @@ function Overview({ build, meta, go, viewer }) {
       <section className="panel">
         <div className="panel-head"><h2>Downloads</h2><code>/api/</code></div>
         <div className="file-grid">
-          {["offsets.hpp", "offsets.cs", "offsets.json", "fflags.json", "functions.json", "struct.hpp"].map((file) => (
+          {["offsets.hpp", "offsets.cs", "offsets.json", "fflags.json", "bytecode.hpp", "bytecode.json", "functions.json", "struct.hpp"].map((file) => (
             <a key={file} className="file-card" href={viewer(`api/${file}`)} target="_blank" rel="noreferrer"><span className="file-icon"><Icon /></span>{file}</a>
           ))}
         </div>
       </section>
     </>
+  );
+}
+
+function BytecodePanel({ meta, viewer }) {
+  const bc = meta?.bytecode || {};
+  return (
+    <section className="panel">
+      <div className="panel-head"><h2>Bytecode signer</h2><code>Testing::Profile</code></div>
+      <p className="muted">Native.Verify / Native.Key / Native.DestroyString and the 4 signature tables computed from the current client binary.</p>
+      <div className="kv">
+        <div><span>key value</span><b>{bc.key_value ?? "unknown"}</b></div>
+        {Object.entries(bc.native || {}).map(([k, v]) => <div key={k}><span>Native.{k}</span><b>{v}</b></div>)}
+        {Object.entries(bc.tables || {}).map(([k, v]) => <div key={k}><span>Tables.{k}</span><b>{v}</b></div>)}
+      </div>
+      <div className="group">
+        <h3>Files</h3>
+        <div className="file-grid">
+          {["bytecode.hpp", "bytecode.cs", "bytecode.json"].map((file) => (
+            <a key={file} className="file-card" href={viewer(`api/${file}`)} target="_blank" rel="noreferrer"><span className="file-icon"><Icon /></span>{file}</a>
+          ))}
+          {BYTECODE_BINS.map((file) => (
+            <a key={file} className="file-card" href={`./api/${file}`} download><span className="file-icon"><Icon /></span>{file}</a>
+          ))}
+        </div>
+      </div>
+    </section>
   );
 }
 
@@ -347,6 +398,9 @@ function Api({ build }) {
     ["/api/offsets.hpp", "C++ constants", "C++"],
     ["/api/offsets.cs", "C# constants", "C#"],
     ["/api/fflags_all.json", "all fflags with address", "fflags"],
+    ["/api/bytecode.json", "bytecode signer (Testing::Profile)", "bytecode"],
+    ["/api/bytecode.hpp", "C++ bytecode constants", "C++"],
+    ["/api/bytecode.cs", "C# bytecode constants", "C#"],
     ["/api/functions_all.json", "callable function RVAs", "functions"],
     ["/api/version", "plain version string", "text"],
   ];
