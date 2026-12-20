@@ -1,9 +1,6 @@
 {
   "version": "version-c1f9d027352b4852",
   "offsets": {
-    "TaskScheduler": {
-      "Pointer": 141199144
-    },
     "VisualEngine": {
       "Pointer": 144869096
     },
@@ -11,7 +8,7 @@
       "Pointer": 144869096
     },
     "Animator": {
-      "ActiveAnimations": 2152
+      "ActiveAnimations": 2304
     },
     "Attachment": {
       "Position": 12
@@ -26,10 +23,13 @@
       "BrickColor": 40
     },
     "UserInputService": {
-      "WindowInputState": 728
+      "WindowInputState": 648
     },
     "PlayerConfigurer": {
-      "Pointer": 775
+      "Pointer": 0
+    },
+    "ScriptContext": {
+      "RequireBypass": 0
     }
   },
   "fflags": {},

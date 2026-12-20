@@ -2,7 +2,6 @@
  "functions": {
   "ClientSend": "0x45EB960",
   "ConvertItemEnumToString": "0x4DB12C0",
-  "CubeTextures": "0x4300840",
   "DrawCubeCall": "0x4304310",
   "DrawSkyEnv": "0x4304310",
   "DrawSkyPixel": "0x4304310",
@@ -12,7 +11,10 @@
   "FireClient": "0x3FE3170",
   "FireServer": "0x3FE2FE0",
   "FireTouchInterest": "0xB1A8D0",
+  "InvokeClient": "0x405A9D0",
+  "InvokeServer": "0x405A6E0",
   "PrintIdentity": "0x21A3F80",
+  "SkyThread": "0x42FFDB0",
   "TaskWait": "0x21ACB90"
  }
 }

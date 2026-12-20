@@ -9,10 +9,6 @@
    "rva": "0x4DB12C0"
   },
   {
-   "name": "CubeTextures",
-   "rva": "0x4300840"
-  },
-  {
    "name": "DrawCubeCall",
    "rva": "0x4304310"
   },
@@ -49,8 +45,20 @@
    "rva": "0xB1A8D0"
   },
   {
+   "name": "InvokeClient",
+   "rva": "0x405A9D0"
+  },
+  {
+   "name": "InvokeServer",
+   "rva": "0x405A6E0"
+  },
+  {
    "name": "PrintIdentity",
    "rva": "0x21A3F80"
+  },
+  {
+   "name": "SkyThread",
+   "rva": "0x42FFDB0"
   },
   {
    "name": "TaskWait",

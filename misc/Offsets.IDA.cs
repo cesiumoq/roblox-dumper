@@ -1,4 +1,4 @@
-// Genere par SWC Dumper (converti depuis IDA DUMPER.hpp) - 2026-12-19 20:13
+// Genere par SWC Dumper (converti depuis IDA DUMPER.hpp) - 2026-12-20 01:06
 using System;
 namespace Offsets
 {
@@ -33,15 +33,17 @@ namespace Offsets
         public const long FireAllClients = 0x3fe3390;
         public const long FireClient = 0x3fe3170;
         public const long FireServer = 0x3fe2fe0;
+        public const long InvokeClient = 0x405a9d0;
+        public const long InvokeServer = 0x405a6e0;
     }
     public static class Sky
     {
-        public const long CubeTextures = 0x4300840;
         public const long DrawCubeCall = 0x4304310;
         public const long DrawSkyEnv = 0x4304310;
         public const long DrawSkyPixel = 0x4304310;
         public const long DrawStars = 0x4304310;
         public const long DrawSun = 0x4304310;
+        public const long SkyThread = 0x42ffdb0;
     }
     public static class RakNet
     {

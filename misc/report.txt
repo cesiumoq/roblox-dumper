@@ -2,17 +2,18 @@ SWC Dumper - rapport
 ====================
 
 Classe               Champ                          Valeur       Methode     Detail
-TaskScheduler        Pointer                        0x86a8728    STATIC      ancre string, cands=0x86a8728, 0x939dc10
-FakeDataModel        Pointer                        0x8a286e8    STATIC      vftable=0x7652388 score=1.6 accessors=1 refs=3 bonus=0 | top3=0x8a286e8, 0x8a29418, 0x8a29410
-VisualEngine         Pointer                        0x8a286e8    STATIC      vftable=0x7614de0 score=1.6 accessors=1 refs=3 bonus=0 | top3=0x8a286e8, 0x8a29418, 0x8a29410
+TaskScheduler        Pointer                        -            FAIL        ancre string introuvable
+FakeDataModel        Pointer                        0x8a286e8    STATIC      vftable=0x7652388 score=1.6 accessors=1 refs=3 bonus=0 | top3=0x8a286e8, 0x8a282b8, 0x8a29418
+VisualEngine         Pointer                        0x8a286e8    STATIC      vftable=0x7614de0 score=1.6 accessors=1 refs=3 bonus=0 | top3=0x8a286e8, 0x8a282b8, 0x8a29418
 FFlags               NextGenReplicatorEnabledWrite4 -            FAIL        string/ref introuvable
 FFlags               S2PhysicsSenderRate            -            FAIL        string/ref introuvable
-Animator             ActiveAnimations               0x868        STALE       fallback ancien dump: string propriete absente
+Animator             ActiveAnimations               0x900        STALE       fallback ancien dump: string propriete absente
 Attachment           Position                       0xc          REFLECTION  conf=0 cands=13 assoc=False top=0xc[n1,s0,l1]
 Seat                 Occupant                       0x138        REFLECTION  conf=1 cands=1 assoc=False top=0x138[n1,s1,l0], 0x140[n1,s1,l0], 0x148[n1,s1,l0]
-StatsItem            Value                          0x28         REFLECTION  conf=2 cands=11 assoc=False top=0x28[n6,s3,l3], 0x20[n4,s3,l1], 0x18[n4,s1,l3]
+StatsItem            Value                          0x28         REFLECTION  conf=2 cands=9 assoc=False top=0x28[n5,s3,l2], 0x20[n4,s3,l1], 0x18[n4,s1,l3]
 Team                 BrickColor                     0x28         REFLECTION  conf=2 cands=5 assoc=False top=0x28[n2,s1,l1], 0x18[n5,s0,l5], 0xc[n1,s1,l0]
-UserInputService     WindowInputState               0x2d8        STALE       fallback ancien dump: string propriete absente
-PlayerConfigurer     Pointer                        0x307        STALE       fallback ancien dump (recette manquante)
+UserInputService     WindowInputState               0x288        STALE       fallback ancien dump: string propriete absente
+PlayerConfigurer     Pointer                        0            STALE       fallback ancien dump (recette manquante)
+ScriptContext        RequireBypass                  0            STALE       fallback ancien dump (recette manquante)
 
-Total: FAIL=2, REFLECTION=4, STALE=3, STATIC=3
+Total: FAIL=3, REFLECTION=4, STALE=4, STATIC=2

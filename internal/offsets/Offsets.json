@@ -1,7 +1,7 @@
 {
  "version": "version-c1f9d027352b4852",
- "time": "2026-12-19 20:13:33",
- "total": 419,
+ "time": "2026-12-20 01:06:04",
+ "total": 421,
  "classes": {
   "Task": {
    "TaskWait": 35310480
@@ -37,10 +37,11 @@
   "RemoteEvent": {
    "FireAllClients": 66990992,
    "FireClient": 66990448,
-   "FireServer": 66990048
+   "FireServer": 66990048,
+   "InvokeClient": 67480016,
+   "InvokeServer": 67479264
   },
   "Sky": {
-   "CubeTextures": 70256704,
    "DrawCubeCall": 70271760,
    "DrawSkyEnv": 70271760,
    "DrawSkyPixel": 70271760,
@@ -48,6 +49,7 @@
    "DrawSun": 70271760,
    "MoonAngularSize": 556,
    "MoonTextureId": 176,
+   "SkyThread": 70254000,
    "SkyboxBk": 224,
    "SkyboxDn": 272,
    "SkyboxFt": 320,

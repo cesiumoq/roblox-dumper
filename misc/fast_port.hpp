@@ -1,6 +1,6 @@
-/* fast-port of the IDA dumper (no IDA) - 2026-12-19 20:13
+/* fast-port of the IDA dumper (no IDA) - 2026-12-20 01:06
 Roblox Version:   0.0.0.0
-Total Offsets:    22 */
+Total Offsets:    24 */
 
 namespace Task {
     // TaskDefer: only 0 xrefs
@@ -54,8 +54,8 @@ namespace RemoteEvent {
     FireServer = REBASE(0x3FE2FE0);
     FireClient = REBASE(0x3FE3170);
     FireAllClients = REBASE(0x3FE3390);
-    // InvokeServer: only 0 xrefs
-    // InvokeClient: only 0 xrefs
+    InvokeServer = REBASE(0x405A6E0);
+    InvokeClient = REBASE(0x405A9D0);
 }
 
 namespace Sky {
@@ -64,8 +64,8 @@ namespace Sky {
     DrawSkyEnv = REBASE(0x4304310);
     DrawSun = REBASE(0x4304310);
     DrawStars = REBASE(0x4304310);
-    // SkyThread: only 0 xrefs
-    CubeTextures = REBASE(0x4300840);
+    SkyThread = REBASE(0x42FFDB0);
+    // CubeTextures: only 0 xrefs
     // SkyGroup: NO GLOBAL
 }
 

@@ -1,0 +1,44 @@
+{
+ "version": "version-c1f9d027352b4852",
+ "time": "2026-12-20 01:06:03",
+ "key_value": "0x826e4a46",
+ "native": {
+  "Verify": "0x21056e0",
+  "DestroyString": "0x76fab0",
+  "Key": "0x6b8c15c"
+ },
+ "tables": {
+  "Constants": "0x711a0a0",
+  "LinearA": "0x711a0b0",
+  "LinearB": "0x710a0a0",
+  "Quadratic": "0x6d4a0a0"
+ },
+ "layout": [
+  "Quadratic",
+  "LinearB",
+  "Constants",
+  "LinearA"
+ ],
+ "files": {
+  "signature_constant.bin": {
+   "table": "Constants",
+   "size": 16,
+   "sha256": "b2bd6c703ca510b48007125085cc6b6d96517b5fa09b918df11a5bde5ce854ea"
+  },
+  "signature_linear_a.bin": {
+   "table": "LinearB",
+   "size": 65536,
+   "sha256": "36362d3346d0838f9bfedf0d59f312f4b052bac70951af5d84a94bffebca9f43"
+  },
+  "signature_linear_b.bin": {
+   "table": "LinearA",
+   "size": 65536,
+   "sha256": "f12bb1600ebfec2da89bca145f61f6effc78f78083e65f480faad970161b0439"
+  },
+  "signature_quadratic.bin": {
+   "table": "Quadratic",
+   "size": 3932160,
+   "sha256": "f7dae83e35147a610d7186e1eeb50671fd3a44a2095809dfc4fbfd86d06b0a64"
+  }
+ }
+}

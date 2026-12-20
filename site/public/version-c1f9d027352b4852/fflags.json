@@ -1,4 +1,9 @@
 {
+ "fflag_list": {
+  "Pointer": "0x8B03AD8",
+  "ToFlag": "0x30",
+  "ToValue": "0x20"
+ },
  "flags": {
   "AANullRolloutTest": "0x8709F30",
   "ACEAnimationFromVideoCreatorServiceWithAssetImport": "0x86E64F8",

@@ -1,18 +1,32 @@
 {
  "build_number": "c1f9d027352b4852",
- "generated_at": "2026-12-19T19:13:33Z",
- "dump_seconds": 47.7,
+ "generated_at": "2026-12-20T00:06:04Z",
+ "dump_seconds": 43.2,
  "valid": true,
  "offsets": {
-  "count": 419
+  "count": 421
  },
  "fflags": {
   "count": 15537
  },
  "functions": {
-  "count": 14
+  "count": 16
  },
  "classes": {
   "count": 78
+ },
+ "bytecode": {
+  "key_value": "0x826e4a46",
+  "native": {
+   "Verify": "0x21056e0",
+   "DestroyString": "0x76fab0",
+   "Key": "0x6b8c15c"
+  },
+  "tables": {
+   "Constants": "0x711a0a0",
+   "LinearA": "0x711a0b0",
+   "LinearB": "0x710a0a0",
+   "Quadratic": "0x6d4a0a0"
+  }
  }
 }

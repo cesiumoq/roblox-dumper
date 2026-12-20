@@ -1,11 +1,10 @@
 {
  "version": "version-c1f9d027352b4852",
- "time": "2026-12-19 20:13:33",
- "total": 14,
+ "time": "2026-12-20 01:06:04",
+ "total": 16,
  "functions": {
   "ClientSend": 73316704,
   "ConvertItemEnumToString": 81466048,
-  "CubeTextures": 70256704,
   "DrawCubeCall": 70271760,
   "DrawSkyEnv": 70271760,
   "DrawSkyPixel": 70271760,
@@ -15,7 +14,10 @@
   "FireClient": 66990448,
   "FireServer": 66990048,
   "FireTouchInterest": 11643088,
+  "InvokeClient": 67480016,
+  "InvokeServer": 67479264,
   "PrintIdentity": 35274624,
+  "SkyThread": 70254000,
   "TaskWait": 35310480
  }
 }

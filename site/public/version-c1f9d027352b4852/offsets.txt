@@ -2,11 +2,11 @@
 
 /*                  https://roblox-dump.vercel.app
 
-/*  Total Offsets   :  419
+/*  Total Offsets   :  421
 
-/*  Dumped At       : 19:13 19/12/2026 (GMT)
+/*  Dumped At       : 00:06 20/12/2026 (GMT)
 
-/*  Dumped In       : 47,7s
+/*  Dumped In       : 43,2s
 
 */
 AnimationTrack.Animation = 0xA0
@@ -313,6 +313,8 @@ RbxTransport.RtcAppConnection = 0x7574760
 RemoteEvent.FireAllClients = 0x3FE3390
 RemoteEvent.FireClient = 0x3FE3170
 RemoteEvent.FireServer = 0x3FE2FE0
+RemoteEvent.InvokeClient = 0x405A9D0
+RemoteEvent.InvokeServer = 0x405A6E0
 RenderJob.FakeDataModel = 0x38
 RenderJob.RealDataModel = 0x1F0
 RenderJob.RenderView = 0x1E0
@@ -332,7 +334,6 @@ ScriptContext.VTable = 0x7566088
 ScriptContext.VTableSub = 0x726A228
 ScriptContext.VTableSubSlot = 0x98
 Seat.Occupant = 0x200
-Sky.CubeTextures = 0x4300840
 Sky.DrawCubeCall = 0x4304310
 Sky.DrawSkyEnv = 0x4304310
 Sky.DrawSkyPixel = 0x4304310
@@ -340,6 +341,7 @@ Sky.DrawStars = 0x4304310
 Sky.DrawSun = 0x4304310
 Sky.MoonAngularSize = 0x22C
 Sky.MoonTextureId = 0xB0
+Sky.SkyThread = 0x42FFDB0
 Sky.SkyboxBk = 0xE0
 Sky.SkyboxDn = 0x110
 Sky.SkyboxFt = 0x140

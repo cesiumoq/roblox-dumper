@@ -4,17 +4,23 @@
 
 /*  Total FFlags    :  15537
 
-/*  Dumped At       : 19:13 19/12/2026 (GMT)
+/*  Dumped At       : 00:06 20/12/2026 (GMT)
 
-/*  Dumped In       : 47,7s
+/*  Dumped In       : 43,2s
 
 */
 #pragma once
 #include <cstdint>
+#include <string>
 
 namespace FFlagOffsets {
     inline std::string ClientVersion = "version-c1f9d027352b4852";
 
+    namespace FFlagList {
+        inline constexpr uintptr_t Pointer = 0x8B03AD8;
+        inline constexpr uintptr_t ToFlag = 0x30;
+        inline constexpr uintptr_t ToValue = 0x20;
+    }
         inline constexpr uintptr_t AANullRolloutTest = 0x8709F30;
         inline constexpr uintptr_t ACEAnimationFromVideoCreatorServiceWithAssetImport = 0x86E64F8;
         inline constexpr uintptr_t ACSKeepBodyPartFoldersForNonMeshPartChildren = 0x86B8428;

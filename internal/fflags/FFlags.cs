@@ -4,9 +4,9 @@
 
 /*  Total FFlags    :  15537
 
-/*  Dumped At       : 19:13 19/12/2026 (GMT)
+/*  Dumped At       : 00:06 20/12/2026 (GMT)
 
-/*  Dumped In       : 47,5s
+/*  Dumped In       : 43,1s
 
 */
 namespace FFlagOffsets
@@ -17,9 +17,9 @@ namespace FFlagOffsets
     }
     public static class FFlagList
     {
-        public const long Pointer = 0x0;
-        public const long ToFlag = 0x0;
-        public const long ToValue = 0x0;
+        public const long Pointer = 0x8b03ad8;
+        public const long ToFlag = 0x30;
+        public const long ToValue = 0x20;
     }
     public static class FFlags
     {

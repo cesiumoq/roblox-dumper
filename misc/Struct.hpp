@@ -2,11 +2,11 @@
 
 /*                  https://roblox-dump.vercel.app
 
-/*  Total Offsets   :  419
+/*  Total Offsets   :  421
 
-/*  Dumped At       : 19:13 19/12/2026 (GMT)
+/*  Dumped At       : 00:06 20/12/2026 (GMT)
 
-/*  Dumped In       : 47,5s
+/*  Dumped In       : 43,1s
 
 */
 #pragma once
@@ -466,6 +466,8 @@ struct RemoteEvent {
     uintptr_t FireServer; // 0x3FE2FE0
     uintptr_t FireClient; // 0x3FE3170
     uintptr_t FireAllClients; // 0x3FE3390
+    uintptr_t InvokeServer; // 0x405A6E0
+    uintptr_t InvokeClient; // 0x405A9D0
 };
 
 struct RenderJob {
@@ -518,7 +520,7 @@ struct Sky {
     uintptr_t SunAngularSize; // 0x224
     uintptr_t MoonAngularSize; // 0x22C
     uintptr_t StarCount; // 0x230
-    uintptr_t CubeTextures; // 0x4300840
+    uintptr_t SkyThread; // 0x42FFDB0
     uintptr_t DrawCubeCall; // 0x4304310
     uintptr_t DrawSkyEnv; // 0x4304310
     uintptr_t DrawSkyPixel; // 0x4304310
